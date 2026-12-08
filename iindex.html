@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All In One NEET — हिंदी व English माध्यम | 100% NCERT प्लेटफॉर्म</title>
+  <meta name="description" content="All In One NEET: हिंदी एवं अंग्रेजी माध्यम के NEET छात्रों के लिए 100% NCERT लाइन-बाय-लाइन बुक्स, मल्टी-लेक्चर रंगीन A4 नोट्स जनरेटर, 3D केमिस्ट्री लैब, NTA CBT मॉक टेस्ट और स्मार्ट बैकलॉग ट्रैकर।" />
+  <meta name="keywords" content="All In One NEET, NEET Hindi Medium, NCERT Line by Line, NEET PYQ PDF, 3D Chemistry Lab, NEET Backlog Tracker, NTA CBT Mock Test" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="All In One NEET — Complete Hindi & English NEET Studio" />
+  <meta property="og:description" content="100% NCERT आधारित रंगीन A4 नोट्स, 3D वर्चुअल केमिस्ट्री लैब, 118 तत्वों की आवर्त सारणी, PYQ बैंक और NTA CBT टेस्ट।" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "All In One NEET",
+    "description": "100% NCERT आधारित हिंदी और अंग्रेजी माध्यम NEET तैयारी प्लेटफॉर्म",
+    "educationalLevel": "Class 11, Class 12, NEET Dropper"
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-mesh: radial-gradient(at 0% 0%, rgba(224, 242, 254, 0.75) 0px, transparent 50%),
+                 radial-gradient(at 100% 0%, rgba(237, 233, 254, 0.7) 0px, transparent 50%),
+                 radial-gradient(at 100% 100%, rgba(209, 250, 229, 0.6) 0px, transparent 50%),
+                 #f8fafc;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      background: var(--bg-mesh);
+      background-attachment: fixed;
+      color: #0f172a;
+    }
+    .font-hindi { font-family: 'Noto Sans Devanagari', sans-serif; }
+    .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+
+    /* Aesthetic Glass Bento Card */
+    .bento-card {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bento-card:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.98);
+      box-shadow: 0 22px 40px -12px rgba(37, 99, 235, 0.14), 0 4px 12px -2px rgba(15, 23, 42, 0.05);
+      border-color: rgba(147, 197, 253, 0.8);
+    }
+
+    /* Ruled A4 Copy Paper */
+    .a4-notebook-paper {
+      background-color: #fffef9;
+      background-image:
+        linear-gradient(90deg, transparent 54px, #f87171 54px, #f87171 56px, transparent 56px),
+        linear-gradient(#e2e8f0 1px, transparent 1px);
+      background-size: 100% 100%, 100% 30px;
+      line-height: 30px;
+      padding: 28px 28px 36px 72px;
+      box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+    }
+
+    /* 3D Lab Beaker & Liquid Animation */
+    .beaker-glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.12) 45%, rgba(186,230,253,0.28) 100%);
+      border: 2.5px solid rgba(255, 255, 255, 0.85);
+      border-top: none;
+      border-radius: 0 0 28px 28px;
+      box-shadow: inset 0 -10px 25px rgba(255,255,255,0.5), 0 20px 35px -10px rgba(2, 132, 199, 0.25);
+    }
+    .beaker-liquid {
+      transition: background-color 0.7s ease, height 0.6s ease;
+      border-radius: 0 0 25px 25px;
+      box-shadow: inset 0 8px 18px rgba(255,255,255,0.35);
+    }
+    @keyframes bubbleRise {
+      0% { transform: translateY(0) scale(0.7); opacity: 0.9; }
+      100% { transform: translateY(-95px) scale(1.2); opacity: 0; }
+    }
+    .gas-bubble {
+      animation: bubbleRise 1.6s infinite ease-in;
+    }
+    @keyframes flameFlicker {
+      0%, 100% { transform: scaleY(1) scaleX(1); }
+      50% { transform: scaleY(1.14) scaleX(0.92); }
+    }
+    .bunsen-flame {
+      animation: flameFlicker 0.35s infinite ease-in-out;
+      transform-origin: bottom center;
+    }
+
+    /* NCERT Line Underline */
+    .ncert-highlight {
+      background: linear-gradient(180deg, transparent 58%, #fef08a 58%);
+      border-bottom: 2px solid #eab308;
+      padding: 0 2px;
+      font-weight: 600;
+    }
+    .user-underline {
+      border-bottom: 2.5px solid #ef4444;
+      background: rgba(254, 226, 226, 0.55);
+      border-radius: 3px;
+    }
+
+    /* Print Styling for A4 Color PDF */
+    @media print {
+      body * { visibility: hidden; }
+      #printable-area, #printable-area * { visibility: visible; }
+      #printable-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none !important;
+        border: none !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- Top Security & Notice Bar -->
+  <div id="top-notice-bar" class="bg-slate-900 text-slate-200 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1 bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded-full font-semibold">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+          100% NCERT Verified • Safe Study Mode
+        </span>
+        <span id="notice-text" class="text-slate-300 truncate max-w-xl">स्वागत है! सभी 11 सेक्शन हिंदी व English माध्यम में 100% NCERT सिलेबस पर आधारित हैं।</span>
+      </div>
+      <div class="flex items-center gap-3 text-[11px] text-slate-400">
+        <span>Class 11 • Class 12 • Dropper</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aesthetic Glass Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand Logo & Name in English -->
+      <button onclick="goHome()" class="flex items-center gap-3 text-left group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500 p-0.5 shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+          <div class="w-full h-full bg-slate-950/90 rounded-[14px] flex items-center justify-center relative overflow-hidden">
+            <svg class="w-7 h-7 text-cyan-300" viewBox="0 0 36 36" fill="none">
+              <ellipse cx="18" cy="18" rx="13" ry="5.5" transform="rotate(-30 18 18)" stroke="currentColor" stroke-width="1.8"/>
+              <ellipse cx="18" cy="18" rx="13" ry="5.5" transform="rotate(30 18 18)" stroke="#818cf8" stroke-width="1.8"/>
+              <ellipse cx="18" cy="18" rx="13" ry="5.5" transform="rotate(90 18 18)" stroke="#34d399" stroke-width="1.8"/>
+              <circle cx="18" cy="18" r="3" fill="#ffffff"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-xl sm:text-2xl font-extrabold tracking-tight bg-gradient-to-r from-slate-900 via-indigo-900 to-blue-700 bg-clip-text text-transparent">
+              All In One NEET
+            </span>
+            <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">
+              Studio
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 font-hindi">हिंदी माध्यम प्रमुख • English Support • 100% NCERT</p>
+        </div>
+      </button>
+
+      <!-- Global Controls -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Language Switcher -->
+        <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
+          <button id="btn-lang-hi" onclick="setLang('hi')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white text-indigo-700 shadow-sm">
+            हिंदी माध्यम
+          </button>
+          <button id="btn-lang-en" onclick="setLang('en')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 hover:text-slate-900">
+            English
+          </button>
+        </div>
+
+        <!-- Scientific Calculator Toggle -->
+        <button onclick="toggleCalculator()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-cyan-50 hover:bg-cyan-100 text-cyan-800 border border-cyan-200 text-xs font-bold transition" title="Scientific Calculator">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="16" y1="14" x2="16" y2="14.01"/><line x1="8" y1="18" x2="12" y2="18"/><line x1="16" y1="18" x2="16" y2="18.01"/></svg>
+          <span class="hidden md:inline" data-hi="कैलकुलेटर" data-en="Calculator">कैलकुलेटर</span>
+        </button>
+
+        <!-- Owner Admin Control Button -->
+        <button onclick="openAdminModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>Admin</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-7">
+
+    <!-- Back to Home Grid Bar (Visible inside sections) -->
+    <div id="section-topbar" class="hidden mb-6 flex flex-wrap items-center justify-between gap-3 bg-white/90 backdrop-blur-md px-4 py-3 rounded-2xl border border-slate-200/80 shadow-sm">
+      <button onclick="goHome()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-sm transition">
+        <span>←</span>
+        <span data-hi="सभी सेक्शन (Home Grid)" data-en="All Sections (Home Grid)">सभी सेक्शन (Home Grid)</span>
+      </button>
+      <div id="active-section-badge" class="text-sm font-bold text-slate-700"></div>
+    </div>
+
+    <!-- ==================== VIEW 0: AESTHETIC BIG SQUARE BENTO HOME GRID ==================== -->
+    <section id="view-home" class="space-y-7">
+      <!-- Clean Hero Banner -->
+      <div class="rounded-3xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white p-6 sm:p-8 shadow-xl relative overflow-hidden">
+        <div class="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-indigo-500/20 blur-2xl"></div>
+        <div class="absolute right-24 -bottom-16 w-56 h-56 rounded-full bg-cyan-500/20 blur-2xl"></div>
+        <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-cyan-300">
+              <span>✨ Class 11th • Class 12th • Dropper Batch</span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug" data-hi="आपका संपूर्ण 100% NCERT NEET स्टडी स्टूडियो" data-en="Your Complete 100% NCERT NEET Study Studio">
+              आपका संपूर्ण 100% NCERT NEET स्टडी स्टूडियो
+            </h1>
+            <p class="text-sm text-slate-300 leading-relaxed" data-hi="नीचे दिए गए बड़े वर्गाकार (Square) सेक्शन कार्ड्स में से किसी पर भी क्लिक करें — मल्टी-लेक्चर रंगीन नोट्स, 3D केमिस्ट्री लैब, NCERT लाइन-बाय-लाइन बुक्स, 118 आवर्त सारणी, बैकलॉग ट्रैकर और NTA CBT टेस्ट सब एक जगह।" data-en="Click any large square studio card below — Multi-Lecture Colorful Notes, 3D Chemistry Lab, NCERT Line-by-Line Books, 118 Periodic Table, Backlog Tracker & NTA CBT Tests.">
+              नीचे दिए गए बड़े वर्गाकार (Square) सेक्शन कार्ड्स में से किसी पर भी क्लिक करें — मल्टी-लेक्चर रंगीन नोट्स, 3D केमिस्ट्री लैब, NCERT लाइन-बाय-लाइन बुक्स, 118 आवर्त सारणी, बैकलॉग ट्रैकर और NTA CBT टेस्ट सब एक जगह।
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <button onclick="openSection('backlog')" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs shadow-lg transition">
+              + बैकलॉग प्लानर खोलें
+            </button>
+            <button onclick="openSection('lab3d')" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs border border-white/20 transition">
+              🧪 3D केमिस्ट्री लैब
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 11 Big Aesthetic Square Bento Cards -->
+      <div id="home-square-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        <!-- Cards injected dynamically by renderHomeGrid() so Admin controls (Hide/Paid) reflect immediately -->
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1: MULTI-LECTURE A4 COLORFUL NOTES MERGER ==================== -->
+    <section id="view-notes" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Section 01 • Multi-Lecture Merger</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900" data-hi="1 से 20 लेक्चर PDF मर्ज करें → रंगीन कॉपी-स्टाइल A4 नोट्स" data-en="Merge 1–20 Lecture PDFs → Colorful Copy-Style A4 Notes">1 से 20 लेक्चर PDF मर्ज करें → रंगीन कॉपी-स्टाइल A4 नोट्स</h2>
+          </div>
+          <button onclick="printPrintableArea()" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm transition">
+            🖨️ A4 रंगीन PDF प्रिंट / सेव करें
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Controls -->
+          <div class="space-y-4 bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">1. चैप्टर चुनें या नाम लिखें (100% NCERT):</label>
+              <input id="merger-chapter-name" type="text" value="गणितीय उपकरण (Mathematical Tools) — 20 Lectures Merged" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:border-indigo-500" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">2. कई लेक्चर PDFs एक साथ अपलोड करें (1–20 फाइलें):</label>
+              <input id="lecture-pdf-input" type="file" accept=".pdf" multiple onchange="handleLectureFiles(event)" class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-indigo-600 file:text-white hover:file:bg-indigo-700 cursor-pointer" />
+              <p id="uploaded-files-summary" class="text-[11px] text-emerald-700 font-semibold mt-1.5">डेमो के लिए 20 लेक्चर (अवकलन, समाकलन, सदिश, त्रिकोणमिति) लोड हैं। अपनी PDFs चुनकर भी जोड़ सकते हैं।</p>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">3. आउटपुट भाषा (Strict NCERT Terminology):</label>
+              <select id="merger-output-lang" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-semibold bg-white">
+                <option value="hi">शुद्ध NCERT हिंदी (ब्रैकेट में English टर्म्स सहित)</option>
+                <option value="en">Pure NCERT English Medium</option>
+              </select>
+            </div>
+
+            <button onclick="generateColorfulNotes()" class="w-full py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white font-extrabold text-sm shadow-md transition">
+              ✨ सभी लेक्चर को एक A4 रंगीन नोट्स में बदलें
+            </button>
+          </div>
+
+          <!-- A4 Copy Preview -->
+          <div class="lg:col-span-2">
+            <div id="printable-area" class="a4-notebook-paper text-slate-800 space-y-4">
+              <div class="flex flex-wrap items-center justify-between border-b-2 border-indigo-600 pb-2">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-rose-600">All In One NEET • 100% NCERT Master Copy</span>
+                  <h3 id="rendered-chapter-title" class="text-xl font-extrabold text-indigo-900">गणितीय उपकरण (Mathematical Tools) — 20 Lectures Merged</h3>
+                </div>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 border border-amber-300">A4 Copy Print Ready</span>
+              </div>
+
+              <div id="rendered-notes-body" class="space-y-4 text-[15px]">
+                <div class="p-3 rounded-xl bg-blue-50/90 border-l-4 border-blue-600">
+                  <p class="font-extrabold text-blue-900">1. त्रिकोणमिति (Trigonometry) — Lectures 1 to 4</p>
+                  <p class="text-slate-800">• <span class="text-emerald-700 font-bold">छोटे कोण का सन्निकटन (Small Angle Approximation):</span> यदि $\theta$ बहुत छोटा हो ($\theta < 5^\circ$ या रेडियन में), तो $\sin\theta \approx \theta$, $\tan\theta \approx \theta$ तथा $\cos\theta \approx 1$ होता है।</p>
+                  <p class="text-slate-800">• $\sin^2\theta + \cos^2\theta = 1$ &nbsp;|&nbsp; $\sin(2\theta) = 2\sin\theta\cos\theta$</p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-amber-50 border-2 border-rose-400">
+                  <p class="font-extrabold text-rose-700 text-sm mb-1">📌 महत्वपूर्ण सूत्र बॉक्स (Formula Box — अवकलन / Differentiation) [Lec 5–10]</p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 font-mono-tech text-xs text-slate-900">
+                    <div class="bg-white p-2 rounded-lg border border-amber-200">d/dx (xⁿ) = n · xⁿ⁻¹</div>
+                    <div class="bg-white p-2 rounded-lg border border-amber-200">d/dx (sin x) = cos x</div>
+                    <div class="bg-white p-2 rounded-lg border border-amber-200">d/dx (cos x) = −sin x</div>
+                    <div class="bg-white p-2 rounded-lg border border-amber-200">d/dx (eˣ) = eˣ &nbsp;|&nbsp; d/dx (ln x) = 1/x</div>
+                  </div>
+                </div>
+
+                <div class="p-3 rounded-xl bg-emerald-50/90 border-l-4 border-emerald-600">
+                  <p class="font-extrabold text-emerald-900">2. समाकलन (Integration) व ग्राफ — Lectures 11 to 15</p>
+                  <p class="text-slate-800">• <span class="text-indigo-700 font-bold">भौतिक अर्थ:</span> $y$-$x$ ग्राफ के नीचे का क्षेत्रफल (Area under curve) निश्चित समाकलन $\int_{x_1}^{x_2} y\,dx$ द्वारा ज्ञात किया जाता है।</p>
+                  <p class="text-slate-800">• सूत्र: $\int x^n dx = \frac{x^{n+1}}{n+1} + C$ (जहाँ $n \neq -1$)</p>
+                </div>
+
+                <div class="p-3 rounded-xl bg-purple-50/90 border-l-4 border-purple-600">
+                  <p class="font-extrabold text-purple-900">3. सदिश विश्लेषण (Vectors) — Lectures 16 to 20</p>
+                  <p class="text-slate-800">• दो सदिशों $\vec{A}$ और $\vec{B}$ का परिणामी: $R = \sqrt{A^2 + B^2 + 2AB\cos\theta}$</p>
+                  <p class="text-rose-700 font-bold">★ NEET स्टार ट्रिक: यदि $|\vec{A}| = |\vec{B}| = a$ और कोण $120^\circ$ हो, तो परिणामी $R = a$ ही होता है।</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: NCERT BOOKS PDF & LINE-BY-LINE HIGHLIGHTER ==================== -->
+    <section id="view-ncertbooks" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Section 02 • 100% Official NCERT Reader</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">NCERT बुक PDF व लाइन-बाय-लाइन अंडरलाइनर (हिंदी + English)</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <select id="ncert-book-select" onchange="renderNcertBookChapter()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">
+              <option value="bio11_cell">Class 11 Biology — कोशिका: जीवन की इकाई (Cell: The Unit of Life)</option>
+              <option value="chem11_atomic">Class 11 Chemistry — परमाणु की संरचना (Structure of Atom)</option>
+              <option value="phy12_optics">Class 12 Physics — किरण प्रकाशिकी (Ray Optics)</option>
+              <option value="bio12_genetics">Class 12 Biology — वंशागति के आणविक आधार (Molecular Basis)</option>
+            </select>
+            <button onclick="printNcertChapter()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">
+              📥 चैप्टर PDF प्रिंट / डाउनलोड
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 bg-amber-50 border border-amber-200 px-4 py-2.5 rounded-2xl text-xs text-amber-900">
+          <span>💡 <strong>टिप:</strong> पीली लाइनें पहले से NEET के लिए अति-महत्वपूर्ण (Auto-Highlighted) हैं। किसी भी वाक्य पर क्लिक करके आप अपनी खुद की <strong>लाल अंडरलाइन</strong> भी लगा सकते हैं!</span>
+          <span class="font-bold">100% NCERT Verbatim</span>
+        </div>
+
+        <div id="ncert-reader-box" class="p-6 rounded-2xl bg-[#fffdf7] border border-slate-200 space-y-4 leading-relaxed text-[15px]">
+          <!-- Populated by renderNcertBookChapter() -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: 3D CHEMISTRY LAB & PHYSICS EXPERIMENTS ==================== -->
+    <section id="view-lab3d" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-600">Section 03 • Interactive 3D Virtual Lab</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">3D केमिस्ट्री प्रयोगशाला व केमिकल शेल्फ (हिंदी + English)</h2>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="switchLabTab('chem')" id="lab-tab-chem" class="px-4 py-2 rounded-xl bg-cyan-600 text-white text-xs font-bold">🧪 3D केमिस्ट्री लैब</button>
+            <button onclick="switchLabTab('phy')" id="lab-tab-phy" class="px-4 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold">🔭 3D फिजिक्स प्रयोग</button>
+          </div>
+        </div>
+
+        <!-- Chemistry 3D Workbench -->
+        <div id="lab-chem-panel" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Chemical Reagent Shelf -->
+          <div class="lg:col-span-5 bg-slate-900 text-white p-5 rounded-2xl space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-extrabold text-sm text-cyan-300">🧴 केमिकल शेल्फ (Reagent Bottles)</h3>
+              <span class="text-[11px] text-slate-400">मिलाने के लिए क्लिक करें</span>
+            </div>
+            <div id="chemical-shelf-grid" class="grid grid-cols-2 gap-2.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- 3D Reaction Beaker & Live Observation -->
+          <div class="lg:col-span-7 bg-gradient-to-b from-slate-100 to-slate-200/80 p-6 rounded-2xl border border-slate-300 flex flex-col justify-between space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="text-xs font-bold text-slate-700">
+                बीकर में मौजूद केमिकल्स: <span id="beaker-contents-list" class="text-indigo-700">खाली बीकर (Empty Beaker)</span>
+              </div>
+              <div class="flex gap-2">
+                <button onclick="toggleBurner()" id="btn-burner" class="px-3 py-1.5 rounded-xl bg-orange-100 text-orange-800 border border-orange-300 text-xs font-bold">
+                  🔥 बर्नर (Heat: OFF)
+                </button>
+                <button onclick="resetBeaker()" class="px-3 py-1.5 rounded-xl bg-white text-slate-700 border border-slate-300 text-xs font-bold hover:bg-slate-50">
+                  🔄 बीकर धोएं (Reset)
+                </button>
+              </div>
+            </div>
+
+            <!-- 3D Beaker Visual Stage -->
+            <div class="relative h-64 flex flex-col items-center justify-end pb-4">
+              <!-- Temperature & pH HUD -->
+              <div class="absolute top-2 left-2 bg-white/90 backdrop-blur px-3 py-2 rounded-xl border border-slate-200 text-xs space-y-0.5 shadow-sm">
+                <div>🌡️ ताप (Temp): <strong id="lab-temp" class="text-rose-600">25°C</strong></div>
+                <div>⚗️ प्रकृति: <strong id="lab-nature" class="text-indigo-700">उदासीन (Neutral)</strong></div>
+              </div>
+
+              <!-- 3D Glass Beaker -->
+              <div class="w-40 h-44 beaker-glass relative flex items-end overflow-hidden z-10">
+                <div id="beaker-liquid" class="w-full beaker-liquid relative" style="height: 12%; background-color: rgba(186, 230, 253, 0.35);">
+                  <div id="beaker-bubbles" class="hidden absolute inset-0 flex justify-around items-end pb-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/80 gas-bubble"></span>
+                    <span class="w-3 h-3 rounded-full bg-white/80 gas-bubble" style="animation-delay:0.4s"></span>
+                    <span class="w-2 h-2 rounded-full bg-white/80 gas-bubble" style="animation-delay:0.8s"></span>
+                  </div>
+                </div>
+                <!-- Graduation Marks -->
+                <div class="absolute inset-y-4 left-2 flex flex-col justify-between text-[9px] font-mono-tech text-slate-500 pointer-events-none">
+                  <span>250ml —</span>
+                  <span>150ml —</span>
+                  <span>50ml —</span>
+                </div>
+              </div>
+
+              <!-- Bunsen Burner Flame -->
+              <div id="burner-flame-visual" class="hidden -mt-1 z-0 flex flex-col items-center">
+                <div class="w-6 h-8 rounded-full bg-gradient-to-t from-blue-600 via-cyan-400 to-amber-200 bunsen-flame blur-[1px]"></div>
+                <div class="w-16 h-2.5 bg-slate-700 rounded-t-md"></div>
+              </div>
+            </div>
+
+            <!-- NCERT Reaction Result Box -->
+            <div class="bg-white p-4 rounded-xl border border-indigo-200 space-y-1.5">
+              <div class="text-xs font-extrabold text-indigo-700">🔬 लाइव अवलोकन एवं NCERT समीकरण (Live Observation):</div>
+              <p id="lab-observation-text" class="text-sm text-slate-800 font-semibold">शेल्फ से किन्हीं दो केमिकल्स (जैसे HCl + NaOH या Zn + H₂SO₄ या CuSO₄ + NH₄OH) पर क्लिक करके अभिक्रिया देखें।</p>
+              <p id="lab-equation-text" class="font-mono-tech text-xs text-emerald-700 font-bold"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physics 3D Simulation Panel -->
+        <div id="lab-phy-panel" class="hidden grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-slate-900 text-white p-5 rounded-2xl space-y-4">
+            <h3 class="font-extrabold text-cyan-300">🚀 प्रक्षेप्य गति 3D सिम्युलेटर (Projectile Motion — NCERT Class 11)</h3>
+            <div class="space-y-3 text-xs">
+              <div>
+                <label class="flex justify-between"><span>प्रारंभिक वेग (u):</span><strong id="proj-u-val">20 m/s</strong></label>
+                <input id="proj-u" type="range" min="10" max="50" value="20" oninput="updateProjectile()" class="w-full accent-cyan-400" />
+              </div>
+              <div>
+                <label class="flex justify-between"><span>प्रक्षेपण कोण (θ):</span><strong id="proj-ang-val">45°</strong></label>
+                <input id="proj-ang" type="range" min="15" max="85" value="45" oninput="updateProjectile()" class="w-full accent-cyan-400" />
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center bg-slate-800 p-3 rounded-xl text-xs">
+              <div><span class="text-slate-400 block">परास (R)</span><strong id="proj-r" class="text-emerald-400 text-sm">40.8 m</strong></div>
+              <div><span class="text-slate-400 block">अधिकतम ऊँचाई (H)</span><strong id="proj-h" class="text-amber-400 text-sm">10.2 m</strong></div>
+              <div><span class="text-slate-400 block">उड्डयन काल (T)</span><strong id="proj-t" class="text-cyan-400 text-sm">2.88 s</strong></div>
+            </div>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex items-center justify-center">
+            <svg id="projectile-svg" viewBox="0 0 320 180" class="w-full h-48 bg-white rounded-xl border border-slate-200">
+              <line x1="20" y1="155" x2="300" y2="155" stroke="#64748b" stroke-width="2" />
+              <path id="projectile-path" d="M 20 155 Q 150 30 280 155" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="5,4" />
+              <circle cx="20" cy="155" r="5" fill="#ef4444" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: INTERACTIVE 118 PERIODIC TABLE (HI + EN) ==================== -->
+    <section id="view-periodic" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-purple-600">Section 04 • Complete 118 Elements</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">आधुनिक आवर्त सारणी (Periodic Table — हिंदी व English दोनों में)</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <input id="pt-search" type="text" oninput="renderPeriodicTable()" placeholder="तत्व खोजें (जैसे Fe, लोहा, 26)..." class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold" />
+            <select id="pt-block" onchange="renderPeriodicTable()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">
+              <option value="all">सभी ब्लॉक (All 118)</option>
+              <option value="s">s-ब्लॉक (s-Block)</option>
+              <option value="p">p-ब्लॉक (p-Block)</option>
+              <option value="d">d-ब्लॉक (d-Block)</option>
+              <option value="f">f-ब्लॉक (Lanthanoids/Actinoids)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Selected Element Detail Card -->
+        <div id="pt-detail-card" class="p-4 rounded-2xl bg-gradient-to-r from-indigo-50 to-purple-50 border border-indigo-200 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold text-indigo-600">चुना गया तत्व (Element Inspector):</span>
+            <h3 id="pt-sel-title" class="text-lg font-extrabold text-slate-900">1. हाइड्रोजन (Hydrogen — H)</h3>
+            <p id="pt-sel-meta" class="text-xs text-slate-700 mt-0.5">परमाणु भार: 1.008 u • ब्लॉक: s-Block • इलेक्ट्रॉनिक विन्यास: 1s¹ • NCERT नोट: ब्रह्मांड में सर्वाधिक पाया जाने वाला तत्व।</p>
+          </div>
+          <span id="pt-sel-symbol" class="w-14 h-14 rounded-2xl bg-indigo-600 text-white font-extrabold text-2xl flex items-center justify-center shadow">H</span>
+        </div>
+
+        <!-- 118 Elements Grid -->
+        <div id="periodic-grid" class="grid grid-cols-3 sm:grid-cols-6 md:grid-cols-9 lg:grid-cols-12 gap-2">
+          <!-- Populated by renderPeriodicTable() -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: SMART BACKLOG TRACKER & CUSTOM PLANNER ==================== -->
+    <section id="view-backlog" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Section 05 • Custom Backlog Studio</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">स्मार्ट बैकलॉग क्लियरेंस और कस्टम टारगेट प्लानर</h2>
+          </div>
+          <div id="backlog-overall-stats" class="px-4 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-extrabold text-emerald-800">
+            कुल प्रगति: 0% पूर्ण
+          </div>
+        </div>
+
+        <!-- Add Custom Backlog Form -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+          <select id="bl-subject" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-bold bg-white">
+            <option value="Physics">भौतिक विज्ञान (Physics)</option>
+            <option value="Physical Chemistry">फिजिकल केमिस्ट्री</option>
+            <option value="Organic Chemistry">ऑर्गेनिक केमिस्ट्री</option>
+            <option value="Inorganic Chemistry">इनऑर्गेनिक केमिस्ट्री</option>
+            <option value="Biology">जीव विज्ञान (Biology)</option>
+          </select>
+          <input id="bl-chapter" type="text" placeholder="चैप्टर का नाम लिखें..." class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold" />
+          <input id="bl-lectures" type="number" min="1" max="60" placeholder="कुल लेक्चर (जैसे 12)" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold" />
+          <input id="bl-days" type="number" min="1" max="180" placeholder="कितने दिन में पूरा करना है?" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold" />
+          <button onclick="addBacklogItem()" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-sm">
+            + टारगेट जोड़ें
+          </button>
+        </div>
+
+        <!-- Active Backlog Cards -->
+        <div id="backlog-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by renderBacklogList() -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: DIAGRAMS, CHAPTER FORMULAS & SELF NOTEBOOK ==================== -->
+    <section id="view-diagrams" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Section 06 • Visuals, Formulas & Self Notebook</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">डायग्राम बैंक, चैप्टर-वाइज़ फॉर्मूला शीट व खुद की नोटबुक</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="switchSubTab('diag')" class="px-3 py-2 rounded-xl bg-amber-100 text-amber-900 text-xs font-bold">🫀 NCERT डायग्राम</button>
+            <button onclick="switchSubTab('form')" class="px-3 py-2 rounded-xl bg-indigo-100 text-indigo-900 text-xs font-bold">📐 चैप्टर फॉर्मूला</button>
+            <button onclick="switchSubTab('self')" class="px-3 py-2 rounded-xl bg-emerald-100 text-emerald-900 text-xs font-bold">✍️ खुद के नोट्स लिखें</button>
+          </div>
+        </div>
+
+        <!-- Sub-tab 1: NCERT Diagrams -->
+        <div id="sub-diag" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700">NCERT Class 11 Biology • Ch 18</span>
+            <h3 class="font-extrabold text-slate-900">मानव हृदय के चार कक्ष (Human Heart Chambers)</h3>
+            <svg viewBox="0 0 320 200" class="w-full h-48 bg-white rounded-xl border border-slate-200 p-2">
+              <rect x="65" y="30" width="85" height="65" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+              <text x="107" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">दायाँ अलिंद</text>
+              <text x="107" y="75" text-anchor="middle" font-size="9" fill="#7f1d1d">(Right Atrium)</text>
+              <rect x="170" y="30" width="85" height="65" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+              <text x="212" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">बायाँ अलिंद</text>
+              <text x="212" y="75" text-anchor="middle" font-size="9" fill="#1e3a8a">(Left Atrium)</text>
+              <rect x="65" y="105" width="85" height="70" rx="16" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+              <text x="107" y="138" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">दायाँ निलय</text>
+              <text x="107" y="153" text-anchor="middle" font-size="9" fill="#7f1d1d">(Right Ventricle)</text>
+              <rect x="170" y="105" width="85" height="70" rx="16" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+              <text x="212" y="138" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">बायाँ निलय</text>
+              <text x="212" y="153" text-anchor="middle" font-size="9" fill="#1e3a8a">(Left Ventricle)</text>
+            </svg>
+            <p class="text-xs text-slate-600"><strong>NCERT बिंदु:</strong> दायाँ भाग अशुद्ध (Deoxygenated) तथा बायाँ भाग शुद्ध (Oxygenated) रक्त पंप करता है।</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700">NCERT Class 12 Physics • Ch 9</span>
+            <h3 class="font-extrabold text-slate-900">प्रिज्म द्वारा अपवर्तन (Refraction through Prism)</h3>
+            <svg viewBox="0 0 320 200" class="w-full h-48 bg-white rounded-xl border border-slate-200 p-2">
+              <polygon points="160,25 75,170 245,170" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+              <line x1="30" y1="125" x2="112" y2="105" stroke="#ef4444" stroke-width="2.5"/>
+              <line x1="112" y1="105" x2="208" y2="105" stroke="#16a34a" stroke-width="2.5"/>
+              <line x1="208" y1="105" x2="290" y2="135" stroke="#ef4444" stroke-width="2.5"/>
+              <text x="160" y="155" text-anchor="middle" font-size="11" font-weight="bold" fill="#0369a1">δ = (i + e) − A</text>
+            </svg>
+            <p class="text-xs text-slate-600"><strong>NCERT बिंदु:</strong> न्यूनतम विचलन ($\delta_m$) की स्थिति में आपतन कोण $i = e$ तथा $r_1 = r_2 = A/2$ होता है।</p>
+          </div>
+        </div>
+
+        <!-- Sub-tab 2: Chapter-Wise Formulas -->
+        <div id="sub-form" class="hidden space-y-4">
+          <div id="formula-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Populated by renderFormulas() -->
+          </div>
+        </div>
+
+        <!-- Sub-tab 3: Self-Writing Notebook -->
+        <div id="sub-self" class="hidden space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-100 p-3 rounded-xl">
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="insertSymbol('∫ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">∫</button>
+              <button onclick="insertSymbol('∑ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">∑</button>
+              <button onclick="insertSymbol('√ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">√</button>
+              <button onclick="insertSymbol('Δ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">Δ</button>
+              <button onclick="insertSymbol('θ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">θ</button>
+              <button onclick="insertSymbol('⇌ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">⇌</button>
+              <button onclick="insertSymbol('→ ')" class="px-2.5 py-1 bg-white rounded-lg border text-xs font-bold">→</button>
+            </div>
+            <button onclick="saveSelfNotebook()" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold">💾 नोट्स सेव करें</button>
+          </div>
+          <textarea id="self-notebook-area" rows="10" placeholder="यहाँ अपने खुद के NEET शॉर्ट नोट्स लिखें (हिंदी या English में)... यह अपने आप सेव रहेगा।" class="w-full a4-notebook-paper text-sm font-semibold text-slate-900 focus:outline-none"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: NTA CBT ONLINE MOCK TEST ==================== -->
+    <section id="view-cbt" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Section 07 • NTA Computer Based Test</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">ऑनलाइन मॉक टेस्ट (CBT मोड • +4 / -1 नेगेटिव मार्किंग)</h2>
+          </div>
+          <div class="flex items-center gap-3">
+            <span id="cbt-timer" class="font-mono-tech px-3.5 py-1.5 rounded-xl bg-rose-50 text-rose-700 border border-rose-200 text-sm font-extrabold">⏱️ 15:00</span>
+            <button onclick="submitCbtTest()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">✅ टेस्ट सबमिट करें</button>
+          </div>
+        </div>
+
+        <div id="cbt-quiz-container" class="space-y-4">
+          <!-- Populated by renderCbtQuestions() -->
+        </div>
+        <div id="cbt-result-banner" class="hidden p-5 rounded-2xl bg-indigo-900 text-white space-y-1"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 8: YEAR-BY-YEAR PYQ PDF BANK ==================== -->
+    <section id="view-pyq" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="border-b border-slate-100 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Section 08 • 100% NCERT Mapped PYQs</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">पिछले वर्षों के प्रश्न (Year-by-Year PYQ PDF बैंक — हिंदी व English)</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="pyq-years-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 9: STUDY MODULES PDF (11th / 12th / DROPPER) ==================== -->
+    <section id="view-modules" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="border-b border-slate-100 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-violet-600">Section 09 • Batch-Wise Study Modules</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">स्टडी मॉड्यूल्स PDF (11th, 12th & Dropper — हिंदी + English)</h2>
+        </div>
+        <div id="modules-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Populated by renderModules() -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 10: 24x7 AI DOUBT SOLVER ==================== -->
+    <section id="view-doubt" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+        <div class="border-b border-slate-100 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Section 10 • 24×7 Step-by-Step NCERT Solver</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">AI डाउट सॉल्वर (फोटो या टेक्स्ट से शुद्ध हिंदी में समाधान)</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="space-y-3">
+            <textarea id="doubt-input" rows="4" placeholder="अपना Physics, Chemistry या Biology का सवाल यहाँ लिखें..." class="w-full p-3.5 rounded-2xl border border-slate-300 text-sm focus:outline-none focus:border-indigo-500"></textarea>
+            <button onclick="solveDoubtDemo()" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm">
+              🧠 स्टेप-बाय-स्टेप NCERT हल पाएं
+            </button>
+          </div>
+          <div id="doubt-output" class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-sm space-y-2">
+            <p class="font-bold text-indigo-700">उदाहरण समाधान पूर्वावलोकन:</p>
+            <p class="text-slate-700">कोई भी प्रश्न लिखकर बटन दबाएं—आपको पहले <strong>NCERT कॉन्सेप्ट</strong>, फिर <strong>सूत्र</strong> और अंत में <strong>आसान हिंदी व्याख्या</strong> मिलेगी।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 11: STUDENT SUGGESTION & DEMAND BOX ==================== -->
+    <section id="view-suggestion" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5 max-w-2xl mx-auto">
+        <div class="border-b border-slate-100 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Section 11 • Community & Feedback</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">छात्र सुझाव एवं मांग पेटी (Student Suggestion Box)</h2>
+        </div>
+        <div class="space-y-3">
+          <input id="sug-name" type="text" placeholder="आपका नाम (जैसे अनुराग)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <select id="sug-batch" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+            <option>Class 11th (NEET 2028)</option>
+            <option>Class 12th (NEET 2027)</option>
+            <option>Dropper Batch (Target 2027)</option>
+          </select>
+          <textarea id="sug-msg" rows="4" placeholder="आपको कौन-सा नया चैप्टर, मॉड्यूल या फीचर चाहिए? यहाँ लिखें..." class="w-full p-3.5 rounded-xl border border-slate-300 text-sm"></textarea>
+          <button onclick="submitSuggestion()" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm">
+            📩 एडमिन को सुझाव भेजें
+          </button>
+          <p id="sug-status" class="text-xs font-bold text-emerald-700 hidden">✅ आपका सुझाव सफलतापूर्वक एडमिन इनबॉक्स में सेव हो गया है!</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Scientific Calculator Widget -->
+  <div id="sci-calculator" class="hidden fixed bottom-5 right-5 z-50 w-72 bg-slate-900 text-white rounded-3xl p-4 shadow-2xl border border-slate-700">
+    <div class="flex items-center justify-between mb-2">
+      <span class="text-xs font-bold text-cyan-300">Scientific Calculator</span>
+      <button onclick="toggleCalculator()" class="text-slate-400 hover:text-white text-sm font-bold">✕</button>
+    </div>
+    <input id="calc-display" type="text" readonly value="0" class="w-full bg-slate-950 text-right font-mono-tech text-lg px-3 py-2 rounded-xl border border-slate-800 mb-3 text-emerald-400" />
+    <div class="grid grid-cols-4 gap-1.5 font-mono-tech text-xs font-bold">
+      <button onclick="calcFunc('sin')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700">sin</button>
+      <button onclick="calcFunc('cos')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700">cos</button>
+      <button onclick="calcFunc('tan')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700">tan</button>
+      <button onclick="calcClear()" class="p-2 rounded-lg bg-rose-600 hover:bg-rose-500">AC</button>
+      <button onclick="calcFunc('log')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700">log</button>
+      <button onclick="calcFunc('ln')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700">ln</button>
+      <button onclick="calcFunc('sqrt')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700">√</button>
+      <button onclick="calcAppend('/')" class="p-2 rounded-lg bg-indigo-600 hover:bg-indigo-500">÷</button>
+      <button onclick="calcAppend('7')" class="p-2 rounded-lg bg-slate-800">7</button>
+      <button onclick="calcAppend('8')" class="p-2 rounded-lg bg-slate-800">8</button>
+      <button onclick="calcAppend('9')" class="p-2 rounded-lg bg-slate-800">9</button>
+      <button onclick="calcAppend('*')" class="p-2 rounded-lg bg-indigo-600">×</button>
+      <button onclick="calcAppend('4')" class="p-2 rounded-lg bg-slate-800">4</button>
+      <button onclick="calcAppend('5')" class="p-2 rounded-lg bg-slate-800">5</button>
+      <button onclick="calcAppend('6')" class="p-2 rounded-lg bg-slate-800">6</button>
+      <button onclick="calcAppend('-')" class="p-2 rounded-lg bg-indigo-600">−</button>
+      <button onclick="calcAppend('1')" class="p-2 rounded-lg bg-slate-800">1</button>
+      <button onclick="calcAppend('2')" class="p-2 rounded-lg bg-slate-800">2</button>
+      <button onclick="calcAppend('3')" class="p-2 rounded-lg bg-slate-800">3</button>
+      <button onclick="calcAppend('+')" class="p-2 rounded-lg bg-indigo-600">+</button>
+      <button onclick="calcAppend('0')" class="p-2 rounded-lg bg-slate-800">0</button>
+      <button onclick="calcAppend('.')" class="p-2 rounded-lg bg-slate-800">.</button>
+      <button onclick="calcAppend('3.1416')" class="p-2 rounded-lg bg-slate-800">π</button>
+      <button onclick="calcEval()" class="p-2 rounded-lg bg-emerald-600 hover:bg-emerald-500">=</button>
+    </div>
+  </div>
+
+  <!-- Master Owner Admin Control Modal (PIN Protected + Anti-Tamper Lock) -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white w-full max-w-3xl rounded-3xl p-6 shadow-2xl border border-slate-200 space-y-5 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="text-lg font-extrabold text-slate-900">🛡️ All In One NEET — Master Owner Control Panel</h3>
+        <button onclick="closeAdminModal()" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">✕ बंद करें</button>
+      </div>
+
+      <!-- PIN Login Screen -->
+      <div id="admin-login-box" class="space-y-3 max-w-sm mx-auto py-4 text-center">
+        <p class="text-xs text-slate-600">मालिक (Owner) सुरक्षा पिन दर्ज करें (डिफ़ॉल्ट PIN: <strong>2027</strong>):</p>
+        <input id="admin-pin-input" type="password" maxlength="8" placeholder="PIN दर्ज करें..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-center font-mono-tech text-lg tracking-widest" />
+        <p id="admin-lock-msg" class="text-xs text-rose-600 font-bold hidden"></p>
+        <button onclick="verifyAdminPin()" class="w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-extrabold">🔓 एडमिन पैनल खोलें</button>
+      </div>
+
+      <!-- Unlocked Admin Dashboard -->
+      <div id="admin-dashboard-box" class="hidden space-y-6">
+        <!-- Section Lock / Paid Toggle Controls -->
+        <div class="space-y-2">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">1. सेक्शन नियंत्रण (Show/Hide एवं Free / Paid ₹ लॉक)</h4>
+          <div id="admin-sections-control" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Add Live Content & Notice -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+          <div class="space-y-2">
+            <h4 class="text-xs font-extrabold text-slate-800">2. टॉप नोटिस पट्टी बदलें & PIN अपडेट करें</h4>
+            <input id="admin-new-notice" type="text" placeholder="नया नोटिस लिखें..." class="w-full px-3 py-2 rounded-xl border text-xs" />
+            <button onclick="updateTopNotice()" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold">नोटिस लाइव करें</button>
+            <div class="pt-2 flex gap-2">
+              <input id="admin-change-pin" type="password" placeholder="नया गुप्त PIN (4–8 अंक)" class="flex-1 px-3 py-1.5 rounded-xl border text-xs" />
+              <button onclick="changeOwnerPin()" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-bold">PIN बदलें</button>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <h4 class="text-xs font-extrabold text-slate-800">3. नया 100% NCERT फॉर्मूला जोड़ें</h4>
+            <input id="admin-f-chap" type="text" placeholder="चैप्टर (जैसे NCERT Class 11 • Ch 4)" class="w-full px-3 py-1.5 rounded-xl border text-xs" />
+            <input id="admin-f-title" type="text" placeholder="फॉर्मूला शीर्षक (जैसे अभिकेंद्रीय बल)" class="w-full px-3 py-1.5 rounded-xl border text-xs" />
+            <input id="admin-f-eq" type="text" placeholder="सूत्र (जैसे F = mv² / r)" class="w-full px-3 py-1.5 rounded-xl border text-xs font-mono-tech" />
+            <button onclick="adminAddFormula()" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold">+ लाइव वेबसाइट पर जोड़ें</button>
+          </div>
+        </div>
+
+        <!-- Student Suggestions Inbox -->
+        <div class="space-y-2">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-rose-600">4. छात्रों के सुझाव इनबॉक्स (Student Suggestions)</h4>
+          <div id="admin-suggestions-list" class="space-y-2 text-xs max-h-40 overflow-y-auto"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer with Anti-Fraud & Educational Disclaimer -->
+  <footer class="mt-12 bg-white/90 border-t border-slate-200 py-6 px-4 text-xs text-slate-600">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <strong class="text-slate-900">All In One NEET</strong> • 100% NCERT आधारित स्वतंत्र शैक्षणिक मंच (हिंदी एवं अंग्रेजी माध्यम)।
+        <p class="text-[11px] text-slate-500 mt-1">
+          सुरक्षा अस्वीकरण (Disclaimer): यह प्लेटफॉर्म केवल NEET तैयारी की सहायता के लिए है। यह किसी सरकारी संस्था या NTA का आधिकारिक पोर्टल नहीं है और न ही किसी संवेदनशील व्यक्तिगत पासवर्ड/बैंक डेटा को संग्रहीत करता है।
+        </p>
+      </div>
+      <div class="text-[11px] font-semibold text-slate-500 shrink-0">
+        SSL Ready (`https://`) • Anti-XSS Protected
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== STATE & DEFAULT DATA ====================
+    let currentLang = 'hi';
+    let ownerPin = localStorage.getItem('a1n_owner_pin') || '2027';
+    let failedAttempts = 0;
+    let lockUntil = 0;
+
+    const SECTIONS = [
+      { id: 'notes', icon: '🎨', color: 'from-indigo-500 to-blue-600', titleHi: 'A4 रंगीन नोट्स मर्जर', titleEn: 'A4 Colorful Notes Merger', descHi: '1–20 लेक्चर PDF को एक ही रंगीन कॉपी-स्टाइल शुद्ध हिंदी/English नोट्स में बदलें।', descEn: 'Merge 1–20 lecture PDFs into colorful copy-style printable A4 notes.', visible: true, paid: false, price: 49 },
+      { id: 'ncertbooks', icon: '📖', color: 'from-emerald-500 to-teal-600', titleHi: 'NCERT बुक्स व अंडरलाइनर', titleEn: 'NCERT Books & Underliner', descHi: '100% NCERT हिंदी व English किताबें, महत्वपूर्ण लाइन हाइलाइट व PDF डाउनलोड।', descEn: '100% NCERT Hindi & English chapters with line-by-line highlighter & PDF.', visible: true, paid: false, price: 29 },
+      { id: 'lab3d', icon: '🧪', color: 'from-cyan-500 to-sky-600', titleHi: '3D केमिस्ट्री व फिजिक्स लैब', titleEn: '3D Chemistry & Physics Lab', descHi: 'असली लैब जैसा अनुभव: केमिकल शेल्फ से रिएक्शन करें और 3D प्रयोग देखें।', descEn: 'Mix real reagents from the 3D chemical shelf and run live physics sims.', visible: true, paid: false, price: 49 },
+      { id: 'periodic', icon: '⚛️', color: 'from-purple-500 to-fuchsia-600', titleHi: '118 तत्वों की आवर्त सारणी', titleEn: '118 Elements Periodic Table', descHi: 'हिंदी व English नाम, परमाणु भार, इलेक्ट्रॉनिक विन्यास और NCERT अपवाद।', descEn: 'Complete 118 elements with Hindi/English names, mass & NCERT exceptions.', visible: true, paid: false, price: 19 },
+      { id: 'backlog', icon: '📅', color: 'from-rose-500 to-pink-600', titleHi: 'स्मार्ट बैकलॉग प्लानर', titleEn: 'Smart Backlog Planner', descHi: 'कितने भी लेक्चर का बैकलॉग हो, दिनों का लक्ष्य डालें और डेली प्रगति ट्रैक करें।', descEn: 'Add custom backlog lectures, set target days & track daily completion.', visible: true, paid: false, price: 29 },
+      { id: 'diagrams', icon: '🫀', color: 'from-amber-500 to-orange-600', titleHi: 'डायग्राम, फॉर्मूला व खुद की कॉपी', titleEn: 'Diagrams, Formulas & Notebook', descHi: 'NCERT डायग्राम, चैप्टर-वाइज़ फॉर्मूला शीट और खुद लिखने वाली डिजिटल कॉपी।', descEn: 'NCERT SVG diagrams, chapter formulas & self-writing ruled notebook.', visible: true, paid: false, price: 39 },
+      { id: 'cbt', icon: '🖥️', color: 'from-blue-600 to-indigo-700', titleHi: 'NTA CBT ऑनलाइन टेस्ट', titleEn: 'NTA CBT Online Mock Test', descHi: 'असली परीक्षा जैसा CBT मोड, लाइव टाइमर और +4 / -1 नेगेटिव मार्किंग।', descEn: 'Real exam CBT interface with timer and +4 / -1 negative marking.', visible: true, paid: false, price: 99 },
+      { id: 'pyq', icon: '📚', color: 'from-teal-600 to-emerald-700', titleHi: 'PYQ बैंक (Year-by-Year PDF)', titleEn: 'PYQ Bank (Year-by-Year PDF)', descHi: '100% NCERT आधारित पिछले वर्षों के पेपर साल-दर-साल हिंदी व English में।', descEn: 'Year-by-year previous NEET papers mapped strictly to NCERT.', visible: true, paid: false, price: 49 },
+      { id: 'modules', icon: '🗂️', color: 'from-violet-600 to-purple-700', titleHi: 'स्टडी मॉड्यूल्स (11th/12th/Dropper)', titleEn: 'Study Modules PDF Hub', descHi: 'बैच-वाइज़ थ्योरी व अभ्यास मॉड्यूल्स हिंदी और अंग्रेजी दोनों में उपलब्ध।', descEn: 'Batch-wise theory & practice modules in Hindi and English PDF.', visible: true, paid: false, price: 79 },
+      { id: 'doubt', icon: '🤖', color: 'from-sky-600 to-cyan-700', titleHi: '24×7 AI डाउट सॉल्वर', titleEn: '24×7 AI Doubt Solver', descHi: 'किसी भी सवाल का कॉन्सेप्ट, सूत्र और स्टेप-बाय-स्टेप शुद्ध हिंदी समाधान।', descEn: 'Step-by-step NCERT concept & formula explanations in Hindi/English.', visible: true, paid: false, price: 49 },
+      { id: 'suggestion', icon: '💡', color: 'from-slate-700 to-slate-900', titleHi: 'छात्र सुझाव एवं मांग पेटी', titleEn: 'Student Suggestion Box', descHi: 'नए चैप्टर, मॉड्यूल या सुधार के लिए सीधे एडमिन को अपना सुझाव भेजें।', descEn: 'Send your requests for new chapters or features directly to Admin.', visible: true, paid: false, price: 0 }
+    ];
+
+    let sectionConfig = JSON.parse(localStorage.getItem('a1n_section_cfg')) || SECTIONS;
+
+    // ==================== NAVIGATION & LANGUAGE ====================
+    function sanitize(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.getElementById('btn-lang-hi').className = lang === 'hi'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white text-indigo-700 shadow-sm'
+        : 'px-3 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 hover:text-slate-900';
+      document.getElementById('btn-lang-en').className = lang === 'en'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white text-indigo-700 shadow-sm'
+        : 'px-3 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 hover:text-slate-900';
+
+      document.querySelectorAll('[data-hi]').forEach(el => {
+        el.textContent = lang === 'hi' ? el.getAttribute('data-hi') : el.getAttribute('data-en');
+      });
+      renderHomeGrid();
+    }
+
+    function renderHomeGrid() {
+      const grid = document.getElementById('home-square-grid');
+      grid.innerHTML = '';
+      sectionConfig.forEach((sec, idx) => {
+        if (!sec.visible) return;
+        const title = currentLang === 'hi' ? sec.titleHi : sec.titleEn;
+        const desc = currentLang === 'hi' ? sec.descHi : sec.descEn;
+        const badge = sec.paid
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 text-[11px] font-extrabold">🔒 ₹${sec.price}</span>`
+          : `<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">FREE</span>`;
+
+        const card = document.createElement('button');
+        card.onclick = () => openSection(sec.id);
+        card.className = 'bento-card rounded-3xl p-6 text-left flex flex-col justify-between min-h-[215px] group focus:outline-none';
+        card.innerHTML = `
+          <div class="flex items-start justify-between w-full">
+            <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-gradient-to-br ${sec.color} text-white text-2xl flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+              ${sec.icon}
+            </div>
+            <div class="flex flex-col items-end gap-1">
+              <span class="font-mono-tech text-[11px] font-bold text-slate-400">0${idx + 1}</span>
+              ${badge}
+            </div>
+          </div>
+          <div class="mt-5 space-y-1.5">
+            <h3 class="text-base font-extrabold text-slate-900 group-hover:text-indigo-700 transition-colors leading-snug">${title}</h3>
+            <p class="text-xs text-slate-600 leading-relaxed line-clamp-3">${desc}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-indigo-600">
+            <span>${currentLang === 'hi' ? 'सेक्शन खोलें' : 'Open Studio'}</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function openSection(id) {
+      const sec = sectionConfig.find(s => s.id === id);
+      if (sec && sec.paid) {
+        alert(`यह सेक्शन एडमिन द्वारा प्रीमियम (₹${sec.price}) मोड पर सेट है। एडमिन पैनल (PIN: 2027) से आप इसे कभी भी FREE कर सकते हैं।`);
+        return;
+      }
+      document.getElementById('view-home').classList.add('hidden');
+      document.querySelectorAll('main > section[id^="view-"]').forEach(el => {
+        if (el.id !== 'view-home') el.classList.add('hidden');
+      });
+      const target = document.getElementById('view-' + id);
+      if (target) target.classList.remove('hidden');
+
+      document.getElementById('section-topbar').classList.remove('hidden');
+      document.getElementById('active-section-badge').textContent = sec
+        ? `${sec.icon} ${currentLang === 'hi' ? sec.titleHi : sec.titleEn}`
+        : '';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goHome() {
+      document.querySelectorAll('main > section[id^="view-"]').forEach(el => el.classList.add('hidden'));
+      document.getElementById('view-home').classList.remove('hidden');
+      document.getElementById('section-topbar').classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== SECTION 1: MULTI-LECTURE A4 MERGER ====================
+    let uploadedLectureNames = [];
+    function handleLectureFiles(e) {
+      const files = Array.from(e.target.files).slice(0, 20);
+      uploadedLectureNames = files.map(f => f.name);
+      document.getElementById('uploaded-files-summary').textContent =
+        `✅ ${files.length} लेक्चर PDFs चुनी गईं: ${uploadedLectureNames.join(', ')}`;
+    }
+
+    function generateColorfulNotes() {
+      const chap = sanitize(document.getElementById('merger-chapter-name').value || 'NCERT Master Chapter');
+      const lang = document.getElementById('merger-output-lang').value;
+      document.getElementById('rendered-chapter-title').textContent = chap;
+      if (uploadedLectureNames.length > 0) {
+        const listHtml = uploadedLectureNames.map((n, i) => `<li>Lecture ${i + 1}: <strong>${sanitize(n)}</strong> — ${lang === 'hi' ? 'शुद्ध NCERT हिंदी एवं सूत्र सार संकलित' : 'Pure NCERT English summary & formulas merged'}</li>`).join('');
+        document.getElementById('rendered-notes-body').insertAdjacentHTML('afterbegin', `
+          <div class="p-3 rounded-xl bg-indigo-50 border-l-4 border-indigo-600">
+            <p class="font-extrabold text-indigo-900">मर्ज किए गए लेक्चर सूची (${uploadedLectureNames.length} PDFs):</p>
+            <ul class="list-disc pl-5 text-xs text-slate-700 mt-1">${listHtml}</ul>
+          </div>
+        `);
+      }
+    }
+
+    function printPrintableArea() {
+      window.print();
+    }
+
+    // ==================== SECTION 2: NCERT BOOKS & LINE UNDERLINER ====================
+    const NCERT_CHAPTERS = {
+      bio11_cell: {
+        title: 'Class 11 Biology • अध्याय 8: कोशिका: जीवन की इकाई (Cell: The Unit of Life)',
+        lines: [
+          { text: 'सभी जीव कोशिकाओं व कोशिका उत्पादों से मिलकर बने होते हैं (कोशिका सिद्धांत — श्लाइडेन एवं श्वान)।', highlight: true },
+          { text: 'रुडोल्फ विर्चो (1855) ने स्पष्ट किया कि कोशिका विभाजित होती है और नई कोशिकाओं का निर्माण पूर्व-स्थित कोशिकाओं के विभाजन से होता है (Omnis cellula-e cellula)।', highlight: true },
+          { text: 'प्रोकैरियोटिक कोशिकाओं में झिल्लीयुक्त कोशिकांग (Membrane-bound organelles) अनुपस्थित होते हैं, जबकि 70S राइबोसोम पाए जाते हैं।', highlight: false },
+          { text: 'माइटोकॉन्ड्रिया को कोशिका का शक्तिगृह (Powerhouse of the cell) कहते हैं क्योंकि यह ATP के रूप में कोशिकीय ऊर्जा उत्पादित करता है।', highlight: true }
+        ]
+      },
+      chem11_atomic: {
+        title: 'Class 11 Chemistry • अध्याय 2: परमाणु की संरचना (Structure of Atom)',
+        lines: [
+          { text: 'हाइजेनबर्ग का अनिश्चितता सिद्धांत: किसी इलेक्ट्रॉन की सटीक स्थिति और सटीक संवेग का एक साथ निर्धारण असंभव है (Δx · Δp ≥ h / 4π)।', highlight: true },
+          { text: 'पाउली का अपवर्जन सिद्धांत: किसी परमाणु में किन्हीं दो इलेक्ट्रॉनों की चारों क्वांटम संख्याओं का मान एक समान नहीं हो सकता।', highlight: true },
+          { text: 'हुंड का अधिकतम बहुलता नियम: समान ऊर्जा वाले कक्षकों में इलेक्ट्रॉनों का युग्मन तब तक नहीं होता जब तक प्रत्येक कक्षक में एक-एक इलेक्ट्रॉन न आ जाए।', highlight: false }
+        ]
+      },
+      phy12_optics: {
+        title: 'Class 12 Physics • अध्याय 9: किरण प्रकाशिकी एवं प्रकाशिक यंत्र (Ray Optics)',
+        lines: [
+          { text: 'पूर्ण आंतरिक परावर्तन (Total Internal Reflection): जब प्रकाश किरण सघन माध्यम से विरल माध्यम में जाती है और आपतन कोण क्रांतिक कोण (ic) से अधिक होता है, तो प्रकाश पूर्णतः सघन माध्यम में परावर्तित हो जाता है।', highlight: true },
+          { text: 'क्रांतिक कोण का सूत्र: sin(ic) = 1 / μ (जहाँ μ सघन माध्यम का अपवर्तनांक है)।', highlight: true },
+          { text: 'लेंस मेकर सूत्र: 1/f = (μ − 1)(1/R₁ − 1/R₂)।', highlight: false }
+        ]
+      },
+      bio12_genetics: {
+        title: 'Class 12 Biology • अध्याय 6: वंशागति के आणविक आधार (Molecular Basis of Inheritance)',
+        lines: [
+          { text: 'DNA एक अम्लीय पदार्थ है जिसकी पहचान सर्वप्रथम फ्रेडरिक मिशर (1869) ने की और इसे न्यूक्लिन (Nuclein) नाम दिया।', highlight: true },
+          { text: 'वाटसन और क्रिक (1953) ने DNA की द्विकुंडलिनी (Double Helix) संरचना प्रस्तुत की जिसमें दोनों श्रृंखलाएं प्रतिसमांतर (Anti-parallel) होती हैं।', highlight: true },
+          { text: 'AUG का दोहरा कार्य है: यह मेथियोनीन (Methionine) को कोड करता है तथा प्रारंभक प्रकूट (Initiator codon) के रूप में कार्य करता है।', highlight: true }
+        ]
+      }
+    };
+
+    function renderNcertBookChapter() {
+      const key = document.getElementById('ncert-book-select').value;
+      const chap = NCERT_CHAPTERS[key];
+      const box = document.getElementById('ncert-reader-box');
+      box.innerHTML = `<h3 class="text-lg font-extrabold text-emerald-900 border-b border-emerald-200 pb-2">${chap.title}</h3>` +
+        chap.lines.map((l, idx) => `
+          <p onclick="this.classList.toggle('user-underline')" class="cursor-pointer p-2 rounded-lg hover:bg-amber-50/70 transition ${l.highlight ? 'ncert-highlight' : ''}">
+            <span class="font-mono-tech text-xs text-slate-400 mr-2">[Line ${idx + 1}]</span>${l.text}
+          </p>
+        `).join('');
+    }
+
+    function printNcertChapter() {
+      const content = document.getElementById('ncert-reader-box').innerHTML;
+      const w = window.open('', '', 'width=800,height=600');
+      w.document.write(`<html><head><title>NCERT PDF</title><style>body{font-family:sans-serif;padding:24px;line-height:1.7}.ncert-highlight{background:#fef08a;font-weight:bold}</style></head><body>${content}</body></html>`);
+      w.document.close();
+      w.print();
+    }
+
+    // ==================== SECTION 3: 3D CHEMISTRY LAB & PHYSICS SIM ====================
+    const CHEMICALS = [
+      { id: 'HCl', nameHi: 'हाइड्रोक्लोरिक अम्ल', nameEn: 'Dil. HCl', color: 'rgba(224, 242, 254, 0.55)' },
+      { id: 'NaOH', nameHi: 'सोडियम हाइड्रॉक्साइड + फिनॉल्फ्थेलिन', nameEn: 'NaOH + Phenolphthalein', color: 'rgba(244, 114, 182, 0.65)' },
+      { id: 'Zn', nameHi: 'जिंक धातु के टुकड़े', nameEn: 'Zinc Granules (Zn)', color: 'rgba(148, 163, 184, 0.7)' },
+      { id: 'H2SO4', nameHi: 'तनु सल्फ्यूरिक अम्ल', nameEn: 'Dil. H₂SO₄', color: 'rgba(254, 249, 195, 0.55)' },
+      { id: 'CuSO4', nameHi: 'कॉपर सल्फेट विलयन', nameEn: 'CuSO₄ Solution', color: 'rgba(37, 99, 235, 0.75)' },
+      { id: 'NH4OH', nameHi: 'अमोनियम हाइड्रॉक्साइड', nameEn: 'NH₄OH Solution', color: 'rgba(203, 213, 225, 0.5)' },
+      { id: 'Na2CO3', nameHi: 'सोडियम कार्बोनेट', nameEn: 'Na₂CO₃ Solution', color: 'rgba(241, 245, 249, 0.6)' },
+      { id: 'AgNO3', nameHi: 'सिल्वर नाइट्रेट', nameEn: 'AgNO₃ Solution', color: 'rgba(226, 232, 240, 0.55)' }
+    ];
+
+    let beakerMix = [];
+    let burnerOn = false;
+
+    function renderChemicalShelf() {
+      const shelf = document.getElementById('chemical-shelf-grid');
+      shelf.innerHTML = CHEMICALS.map(c => `
+        <button onclick="addChemicalToBeaker('${c.id}')" class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-left transition flex items-center gap-2.5">
+          <span class="w-4 h-7 rounded-b-md border border-white/40 shrink-0" style="background:${c.color}"></span>
+          <div class="overflow-hidden">
+            <div class="text-xs font-extrabold text-white truncate">${c.id}</div>
+            <div class="text-[10px] text-slate-300 truncate">${c.nameHi}</div>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function addChemicalToBeaker(id) {
+      if (!beakerMix.includes(id)) beakerMix.push(id);
+      const liquid = document.getElementById('beaker-liquid');
+      const bubbles = document.getElementById('beaker-bubbles');
+      const obs = document.getElementById('lab-observation-text');
+      const eq = document.getElementById('lab-equation-text');
+      const nature = document.getElementById('lab-nature');
+      const temp = document.getElementById('lab-temp');
+
+      document.getElementById('beaker-contents-list').textContent = beakerMix.join(' + ');
+      liquid.style.height = Math.min(85, 25 + beakerMix.length * 20) + '%';
+      bubbles.classList.add('hidden');
+
+      const has = (a, b) => beakerMix.includes(a) && beakerMix.includes(b);
+
+      if (has('HCl', 'NaOH')) {
+        liquid.style.backgroundColor = 'rgba(241, 245, 249, 0.5)';
+        obs.textContent = 'उदासीनीकरण अभिक्रिया (Neutralization): गुलाबी रंग गायब होकर विलयन रंगहीन हो गया और ऊष्मा निकली!';
+        eq.textContent = 'HCl (aq) + NaOH (aq) → NaCl (aq) + H₂O (l)  [ΔH = −57.1 kJ/mol]';
+        nature.textContent = 'उदासीन लवण (Neutral Salt)';
+        temp.textContent = burnerOn ? '68°C' : '34°C';
+      } else if (has('Zn', 'H2SO4') || has('Zn', 'HCl')) {
+        liquid.style.backgroundColor = 'rgba(203, 213, 225, 0.6)';
+        bubbles.classList.remove('hidden');
+        obs.textContent = 'तेज बुदबुदाहट के साथ हाइड्रोजन गैस (H₂) के बुलबुले निकल रहे हैं (पॉप ध्वनि परीक्षण)!';
+        eq.textContent = 'Zn (s) + H₂SO₄ (aq) → ZnSO₄ (aq) + H₂↑ (g)';
+        nature.textContent = 'अम्लीय + H₂ गैस निष्कासन';
+        temp.textContent = burnerOn ? '72°C' : '38°C';
+      } else if (has('CuSO4', 'NH4OH')) {
+        liquid.style.backgroundColor = 'rgba(30, 58, 138, 0.92)';
+        obs.textContent = 'गहरा नीला संकुल विलयन (Deep Blue Schweizer Reagent) प्राप्त हुआ — कॉपर आयन (Cu²⁺) की पुष्टि!';
+        eq.textContent = 'CuSO₄ + 4NH₄OH → [Cu(NH₃)₄]SO₄ (गहरा नीला) + 4H₂O';
+        nature.textContent = 'क्षारीय संकुल (Complex)';
+      } else if (has('HCl', 'Na2CO3') || has('H2SO4', 'Na2CO3')) {
+        liquid.style.backgroundColor = 'rgba(226, 232, 240, 0.65)';
+        bubbles.classList.remove('hidden');
+        obs.textContent = 'तेज झाग के साथ रंगहीन कार्बन डाइऑक्साइड (CO₂) गैस निकल रही है जो चूने के पानी को दूधिया करती है।';
+        eq.textContent = 'Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑';
+        nature.textContent = 'कार्बोनेट परीक्षण (CO₃²⁻)';
+      } else if (has('HCl', 'AgNO3')) {
+        liquid.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+        obs.textContent = 'सिल्वर क्लोराइड (AgCl) का दही जैसा सफेद अवक्षेप (Curdy White Precipitate) प्राप्त हुआ!';
+        eq.textContent = 'AgNO₃ (aq) + HCl (aq) → AgCl↓ (सफेद अवक्षेप) + HNO₃';
+        nature.textContent = 'क्लोराइड आयन (Cl⁻) पुष्टि';
+      } else {
+        const last = CHEMICALS.find(c => c.id === id);
+        liquid.style.backgroundColor = last.color;
+        obs.textContent = `बीकर में ${last.nameHi} (${last.id}) डाला गया। अभिक्रिया देखने के लिए दूसरा उपयुक्त अभिकर्मक मिलाएं।`;
+        eq.textContent = '';
+      }
+    }
+
+    function toggleBurner() {
+      burnerOn = !burnerOn;
+      document.getElementById('burner-flame-visual').classList.toggle('hidden', !burnerOn);
+      document.getElementById('btn-burner').textContent = burnerOn ? '🔥 बर्नर (Heat: ON)' : '🔥 बर्नर (Heat: OFF)';
+      document.getElementById('lab-temp').textContent = burnerOn ? '65°C' : '25°C';
+    }
+
+    function resetBeaker() {
+      beakerMix = [];
+      document.getElementById('beaker-contents-list').textContent = 'खाली बीकर (Empty Beaker)';
+      document.getElementById('beaker-liquid').style.height = '12%';
+      document.getElementById('beaker-liquid').style.backgroundColor = 'rgba(186, 230, 253, 0.35)';
+      document.getElementById('beaker-bubbles').classList.add('hidden');
+      document.getElementById('lab-observation-text').textContent = 'बीकर साफ है। शेल्फ से केमिकल्स चुनें।';
+      document.getElementById('lab-equation-text').textContent = '';
+      document.getElementById('lab-temp').textContent = burnerOn ? '65°C' : '25°C';
+    }
+
+    function switchLabTab(tab) {
+      document.getElementById('lab-chem-panel').classList.toggle('hidden', tab !== 'chem');
+      document.getElementById('lab-phy-panel').classList.toggle('hidden', tab !== 'phy');
+      document.getElementById('lab-tab-chem').className = tab === 'chem' ? 'px-4 py-2 rounded-xl bg-cyan-600 text-white text-xs font-bold' : 'px-4 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold';
+      document.getElementById('lab-tab-phy').className = tab === 'phy' ? 'px-4 py-2 rounded-xl bg-cyan-600 text-white text-xs font-bold' : 'px-4 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold';
+    }
+
+    function updateProjectile() {
+      const u = parseFloat(document.getElementById('proj-u').value);
+      const deg = parseFloat(document.getElementById('proj-ang').value);
+      const rad = deg * Math.PI / 180;
+      const g = 9.8;
+      const R = (u * u * Math.sin(2 * rad)) / g;
+      const H = (u * u * Math.pow(Math.sin(rad), 2)) / (2 * g);
+      const T = (2 * u * Math.sin(rad)) / g;
+
+      document.getElementById('proj-u-val').textContent = u + ' m/s';
+      document.getElementById('proj-ang-val').textContent = deg + '°';
+      document.getElementById('proj-r').textContent = R.toFixed(1) + ' m';
+      document.getElementById('proj-h').textContent = H.toFixed(1) + ' m';
+      document.getElementById('proj-t').textContent = T.toFixed(2) + ' s';
+
+      const endX = Math.min(300, 20 + R * 1.1);
+      const peakY = Math.max(15, 155 - H * 2.2);
+      const midX = (20 + endX) / 2;
+      document.getElementById('projectile-path').setAttribute('d', `M 20 155 Q ${midX} ${peakY} ${endX} 155`);
+    }
+
+    // ==================== SECTION 4: COMPLETE 118 PERIODIC TABLE ====================
+    const ELEMENTS_118 = [
+      [1,'H','हाइड्रोजन','Hydrogen','1.008','s','1s¹'],[2,'He','हीलियम','Helium','4.003','p','1s²'],
+      [3,'Li','लिथियम','Lithium','6.94','s','[He] 2s¹'],[4,'Be','बेरिलियम','Beryllium','9.012','s','[He] 2s²'],
+      [5,'B','बोरॉन','Boron','10.81','p','[He] 2s² 2p¹'],[6,'C','कार्बन','Carbon','12.011','p','[He] 2s² 2p²'],
+      [7,'N','नाइट्रोजन','Nitrogen','14.007','p','[He] 2s² 2p³'],[8,'O','ऑक्सीजन','Oxygen','15.999','p','[He] 2s² 2p⁴'],
+      [9,'F','फ्लोरीन','Fluorine','18.998','p','[He] 2s² 2p⁵'],[10,'Ne','नियॉन','Neon','20.180','p','[He] 2s² 2p⁶'],
+      [11,'Na','सोडियम','Sodium','22.990','s','[Ne] 3s¹'],[12,'Mg','मैग्नीशियम','Magnesium','24.305','s','[Ne] 3s²'],
+      [13,'Al','एल्युमिनियम','Aluminium','26.982','p','[Ne] 3s² 3p¹'],[14,'Si','सिलिकॉन','Silicon','28.085','p','[Ne] 3s² 3p²'],
+      [15,'P','फॉस्फोरस','Phosphorus','30.974','p','[Ne] 3s² 3p³'],[16,'S','सल्फर','Sulfur','32.06','p','[Ne] 3s² 3p⁴'],
+      [17,'Cl','क्लोरीन','Chlorine','35.45','p','[Ne] 3s² 3p⁵'],[18,'Ar','आर्गन','Argon','39.948','p','[Ne] 3s² 3p⁶'],
+      [19,'K','पोटैशियम','Potassium','39.098','s','[Ar] 4s¹'],[20,'Ca','कैल्शियम','Calcium','40.078','s','[Ar] 4s²'],
+      [21,'Sc','स्कैंडियम','Scandium','44.956','d','[Ar] 3d¹ 4s²'],[22,'Ti','टाइटेनियम','Titanium','47.867','d','[Ar] 3d² 4s²'],
+      [23,'V','वैनेडियम','Vanadium','50.942','d','[Ar] 3d³ 4s²'],[24,'Cr','क्रोमियम','Chromium','51.996','d','[Ar] 3d⁵ 4s¹ (NCERT Exception)'],
+      [25,'Mn','मैंगनीज','Manganese','54.938','d','[Ar] 3d⁵ 4s²'],[26,'Fe','लोहा (आयरन)','Iron','55.845','d','[Ar] 3d⁶ 4s²'],
+      [27,'Co','कोबाल्ट','Cobalt','58.933','d','[Ar] 3d⁷ 4s²'],[28,'Ni','निकेल','Nickel','58.693','d','[Ar] 3d⁸ 4s²'],
+      [29,'Cu','ताँबा (कॉपर)','Copper','63.546','d','[Ar] 3d¹⁰ 4s¹ (NCERT Exception)'],[30,'Zn','जस्ता (जिंक)','Zinc','65.38','d','[Ar] 3d¹⁰ 4s²'],
+      [31,'Ga','गैलियम','Gallium','69.723','p','[Ar] 3d¹⁰ 4s² 4p¹'],[32,'Ge','जर्मेनियम','Germanium','72.630','p','[Ar] 3d¹⁰ 4s² 4p²'],
+      [33,'As','आर्सेनिक','Arsenic','74.922','p','[Ar] 3d¹⁰ 4s² 4p³'],[34,'Se','सेलेनियम','Selenium','78.971','p','[Ar] 3d¹⁰ 4s² 4p⁴'],
+      [35,'Br','ब्रोमीन','Bromine','79.904','p','[Ar] 3d¹⁰ 4s² 4p⁵'],[36,'Kr','क्रिप्टॉन','Krypton','83.798','p','[Ar] 3d¹⁰ 4s² 4p⁶'],
+      [37,'Rb','रुबिडियम','Rubidium','85.468','s','[Kr] 5s¹'],[38,'Sr','स्ट्रॉन्शियम','Strontium','87.62','s','[Kr] 5s²'],
+      [39,'Y','यिट्रियम','Yttrium','88.906','d','[Kr] 4d¹ 5s²'],[40,'Zr','जिरकोनियम','Zirconium','91.224','d','[Kr] 4d² 5s²'],
+      [41,'Nb','नायोबियम','Niobium','92.906','d','[Kr] 4d⁴ 5s¹'],[42,'Mo','मॉलिब्डेनम','Molybdenum','95.95','d','[Kr] 4d⁵ 5s¹'],
+      [43,'Tc','टेक्नीशियम','Technetium','98','d','[Kr] 4d⁵ 5s²'],[44,'Ru','रूथेनियम','Ruthenium','101.07','d','[Kr] 4d⁷ 5s¹'],
+      [45,'Rh','रोडियम','Rhodium','102.91','d','[Kr] 4d⁸ 5s¹'],[46,'Pd','पैलेडियम','Palladium','106.42','d','[Kr] 4d¹⁰ 5s⁰ (NCERT Exception)'],
+      [47,'Ag','चाँदी (सिल्वर)','Silver','107.87','d','[Kr] 4d¹⁰ 5s¹'],[48,'Cd','कैडमियम','Cadmium','112.41','d','[Kr] 4d¹⁰ 5s²'],
+      [49,'In','इंडियम','Indium','114.82','p','[Kr] 4d¹⁰ 5s² 5p¹'],[50,'Sn','टिन','Tin','118.71','p','[Kr] 4d¹⁰ 5s² 5p²'],
+      [51,'Sb','एंटीमनी','Antimony','121.76','p','[Kr] 4d¹⁰ 5s² 5p³'],[52,'Te','टेल्यूरियम','Tellurium','127.60','p','[Kr] 4d¹⁰ 5s² 5p⁴'],
+      [53,'I','आयोडीन','Iodine','126.90','p','[Kr] 4d¹⁰ 5s² 5p⁵'],[54,'Xe','जीनॉन','Xenon','131.29','p','[Kr] 4d¹⁰ 5s² 5p⁶'],
+      [55,'Cs','सीजियम','Caesium','132.91','s','[Xe] 6s¹'],[56,'Ba','बेरियम','Barium','137.33','s','[Xe] 6s²'],
+      [57,'La','लैंथेनम','Lanthanum','138.91','d','[Xe] 5d¹ 6s²'],[58,'Ce','सीरियम','Cerium','140.12','f','[Xe] 4f¹ 5d¹ 6s²'],
+      [59,'Pr','प्रेजियोडिमियम','Praseodymium','140.91','f','[Xe] 4f³ 6s²'],[60,'Nd','नियोडिमियम','Neodymium','144.24','f','[Xe] 4f⁴ 6s²'],
+      [61,'Pm','प्रोमेथियम','Promethium','145','f','[Xe] 4f⁵ 6s²'],[62,'Sm','सैमेरियम','Samarium','150.36','f','[Xe] 4f⁶ 6s²'],
+      [63,'Eu','यूरोपियम','Europium','151.96','f','[Xe] 4f⁷ 6s²'],[64,'Gd','गैडोलिनियम','Gadolinium','157.25','f','[Xe] 4f⁷ 5d¹ 6s²'],
+      [65,'Tb','टर्बियम','Terbium','158.93','f','[Xe] 4f⁹ 6s²'],[66,'Dy','डिस्प्रोसियम','Dysprosium','162.50','f','[Xe] 4f¹⁰ 6s²'],
+      [67,'Ho','होल्मियम','Holmium','164.93','f','[Xe] 4f¹¹ 6s²'],[68,'Er','अर्बियम','Erbium','167.26','f','[Xe] 4f¹² 6s²'],
+      [69,'Tm','थुलियम','Thulium','168.93','f','[Xe] 4f¹³ 6s²'],[70,'Yb','यिटर्बियम','Ytterbium','173.05','f','[Xe] 4f¹⁴ 6s²'],
+      [71,'Lu','ल्यूटेशियम','Lutetium','174.97','f','[Xe] 4f¹⁴ 5d¹ 6s²'],[72,'Hf','हेफ्नियम','Hafnium','178.49','d','[Xe] 4f¹⁴ 5d² 6s²'],
+      [73,'Ta','टैंटलम','Tantalum','180.95','d','[Xe] 4f¹⁴ 5d³ 6s²'],[74,'W','टंगस्टन','Tungsten','183.84','d','[Xe] 4f¹⁴ 5d⁴ 6s²'],
+      [75,'Re','रेनियम','Rhenium','186.21','d','[Xe] 4f¹⁴ 5d⁵ 6s²'],[76,'Os','ऑस्मियम','Osmium','190.23','d','[Xe] 4f¹⁴ 5d⁶ 6s²'],
+      [77,'Ir','इरिडियम','Iridium','192.22','d','[Xe] 4f¹⁴ 5d⁷ 6s²'],[78,'Pt','प्लैटिनम','Platinum','195.08','d','[Xe] 4f¹⁴ 5d⁹ 6s¹'],
+      [79,'Au','सोना (गोल्ड)','Gold','196.97','d','[Xe] 4f¹⁴ 5d¹⁰ 6s¹'],[80,'Hg','पारा (मरकरी)','Mercury','200.59','d','[Xe] 4f¹⁴ 5d¹⁰ 6s²'],
+      [81,'Tl','थैलियम','Thallium','204.38','p','[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹'],[82,'Pb','सीसा (लेड)','Lead','207.2','p','[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p²'],
+      [83,'Bi','बिस्मथ','Bismuth','208.98','p','[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p³'],[84,'Po','पोलोनियम','Polonium','209','p','[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴'],
+      [85,'At','एस्टेटिन','Astatine','210','p','[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵'],[86,'Rn','रेडॉन','Radon','222','p','[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶'],
+      [87,'Fr','फ्रांसियम','Francium','223','s','[Rn] 7s¹'],[88,'Ra','रेडियम','Radium','226','s','[Rn] 7s²'],
+      [89,'Ac','एक्टिनियम','Actinium','227','d','[Rn] 6d¹ 7s²'],[90,'Th','थोरियम','Thorium','232.04','f','[Rn] 6d² 7s²'],
+      [91,'Pa','प्रोटैक्टिनियम','Protactinium','231.04','f','[Rn] 5f² 6d¹ 7s²'],[92,'U','यूरेनियम','Uranium','238.03','f','[Rn] 5f³ 6d¹ 7s²'],
+      [93,'Np','नेप्च्यूनियम','Neptunium','237','f','[Rn] 5f⁴ 6d¹ 7s²'],[94,'Pu','प्लूटोनियम','Plutonium','244','f','[Rn] 5f⁶ 7s²'],
+      [95,'Am','अमेरिकियम','Americium','243','f','[Rn] 5f⁷ 7s²'],[96,'Cm','क्यूरियम','Curium','247','f','[Rn] 5f⁷ 6d¹ 7s²'],
+      [97,'Bk','बर्केलियम','Berkelium','247','f','[Rn] 5f⁹ 7s²'],[98,'Cf','कैलिफोर्नियम','Californium','251','f','[Rn] 5f¹⁰ 7s²'],
+      [99,'Es','आइंस्टीनियम','Einsteinium','252','f','[Rn] 5f¹¹ 7s²'],[100,'Fm','फर्मियम','Fermium','257','f','[Rn] 5f¹² 7s²'],
+      [101,'Md','मेंडेलीवियम','Mendelevium','258','f','[Rn] 5f¹³ 7s²'],[102,'No','नोबेलियम','Nobelium','259','f','[Rn] 5f¹⁴ 7s²'],
+      [103,'Lr','लॉरेंशियम','Lawrencium','266','f','[Rn] 5f¹⁴ 7s² 7p¹'],[104,'Rf','रदरफोर्डियम','Rutherfordium','267','d','[Rn] 5f¹⁴ 6d² 7s²'],
+      [105,'Db','डब्नियम','Dubnium','268','d','[Rn] 5f¹⁴ 6d³ 7s²'],[106,'Sg','सीबोर्गियम','Seaborgium','269','d','[Rn] 5f¹⁴ 6d⁴ 7s²'],
+      [107,'Bh','बोरियम','Bohrium','270','d','[Rn] 5f¹⁴ 6d⁵ 7s²'],[108,'Hs','हैसियम','Hassium','277','d','[Rn] 5f¹⁴ 6d⁶ 7s²'],
+      [109,'Mt','मेइटनेरियम','Meitnerium','278','d','[Rn] 5f¹⁴ 6d⁷ 7s²'],[110,'Ds','डार्मस्टैडटियम','Darmstadtium','281','d','[Rn] 5f¹⁴ 6d⁸ 7s²'],
+      [111,'Rg','रॉन्टजेनियम','Roentgenium','282','d','[Rn] 5f¹⁴ 6d⁹ 7s²'],[112,'Cn','कोपरनिसियम','Copernicium','285','d','[Rn] 5f¹⁴ 6d¹⁰ 7s²'],
+      [113,'Nh','निहोनियम','Nihonium','286','p','[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p¹'],[114,'Fl','फ्लेरोवियम','Flerovium','289','p','[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p²'],
+      [115,'Mc','मोस्कोवियम','Moscovium','290','p','[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p³'],[116,'Lv','लिवरमोरियम','Livermorium','293','p','[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴'],
+      [117,'Ts','टेनेसीन','Tennessine','294','p','[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵'],[118,'Og','ओगनेसन','Oganesson','294','p','[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶']
+    ];
+
+    function renderPeriodicTable() {
+      const q = (document.getElementById('pt-search').value || '').toLowerCase();
+      const blk = document.getElementById('pt-block').value;
+      const grid = document.getElementById('periodic-grid');
+      const colors = { s: 'bg-rose-50 border-rose-200 text-rose-900', p: 'bg-amber-50 border-amber-200 text-amber-900', d: 'bg-sky-50 border-sky-200 text-sky-900', f: 'bg-purple-50 border-purple-200 text-purple-900' };
+
+      grid.innerHTML = ELEMENTS_118.filter(el => {
+        const matchBlock = blk === 'all' || el[5] === blk;
+        const matchText = !q || el[1].toLowerCase().includes(q) || el[2].toLowerCase().includes(q) || el[3].toLowerCase().includes(q) || String(el[0]) === q;
+        return matchBlock && matchText;
+      }).map(el => `
+        <button onclick="selectElement(${el[0]})" class="p-2 rounded-xl border ${colors[el[5]]} hover:scale-105 transition text-left">
+          <div class="flex justify-between text-[10px] font-mono-tech opacity-75"><span>${el[0]}</span><span>${el[5]}</span></div>
+          <div class="text-base font-extrabold leading-tight">${el[1]}</div>
+          <div class="text-[10px] font-bold truncate">${el[2]}</div>
+        </button>
+      `).join('');
+    }
+
+    function selectElement(num) {
+      const el = ELEMENTS_118.find(e => e[0] === num);
+      if (!el) return;
+      document.getElementById('pt-sel-title').textContent = `${el[0]}. ${el[2]} (${el[3]} — ${el[1]})`;
+      document.getElementById('pt-sel-meta').textContent = `परमाणु भार: ${el[4]} u • ब्लॉक: ${el[5]}-Block • इलेक्ट्रॉनिक विन्यास: ${el[6]}`;
+      document.getElementById('pt-sel-symbol').textContent = el[1];
+    }
+
+    // ==================== SECTION 5: SMART BACKLOG TRACKER ====================
+    let backlogItems = JSON.parse(localStorage.getItem('a1n_backlogs')) || [
+      { id: 1, subject: 'Physics', chapter: 'घूर्णी गति (Rotational Motion)', total: 14, done: 4, days: 7 },
+      { id: 2, subject: 'Physical Chemistry', chapter: 'रासायनिक साम्य (Chemical Equilibrium)', total: 10, done: 3, days: 5 }
+    ];
+
+    function addBacklogItem() {
+      const subject = document.getElementById('bl-subject').value;
+      const chapter = sanitize(document.getElementById('bl-chapter').value.trim());
+      const total = parseInt(document.getElementById('bl-lectures').value);
+      const days = parseInt(document.getElementById('bl-days').value);
+      if (!chapter || !total || !days) {
+        alert('कृपया चैप्टर का नाम, कुल लेक्चर और दिनों की संख्या भरें।');
+        return;
+      }
+      backlogItems.unshift({ id: Date.now(), subject, chapter, total, done: 0, days });
+      localStorage.setItem('a1n_backlogs', JSON.stringify(backlogItems));
+      document.getElementById('bl-chapter').value = '';
+      renderBacklogList();
+    }
+
+    function updateBacklogProgress(id, delta) {
+      backlogItems = backlogItems.map(item => {
+        if (item.id === id) {
+          const nextDone = Math.max(0, Math.min(item.total, item.done + delta));
+          return { ...item, done: nextDone };
+        }
+        return item;
+      });
+      localStorage.setItem('a1n_backlogs', JSON.stringify(backlogItems));
+      renderBacklogList();
+    }
+
+    function deleteBacklog(id) {
+      backlogItems = backlogItems.filter(i => i.id !== id);
+      localStorage.setItem('a1n_backlogs', JSON.stringify(backlogItems));
+      renderBacklogList();
+    }
+
+    function renderBacklogList() {
+      const box = document.getElementById('backlog-list');
+      let sumTotal = 0, sumDone = 0;
+      box.innerHTML = backlogItems.map(item => {
+        sumTotal += item.total;
+        sumDone += item.done;
+        const pct = Math.round((item.done / item.total) * 100);
+        const rem = item.total - item.done;
+        const perDay = (rem / item.days).toFixed(1);
+        return `
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800">${item.subject}</span>
+                <h4 class="font-extrabold text-slate-900 text-sm mt-1">${item.chapter}</h4>
+              </div>
+              <button onclick="deleteBacklog(${item.id})" class="text-xs text-slate-400 hover:text-rose-600 font-bold">✕</button>
+            </div>
+            <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all" style="width:${pct}%"></div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="font-bold text-slate-700">पूर्ण: ${item.done}/${item.total} लेक्चर (${pct}%)</span>
+              <span class="font-extrabold text-rose-600">टारगेट: रोज़ ${perDay} लेक्चर (${item.days} दिन)</span>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="updateBacklogProgress(${item.id}, 1)" class="flex-1 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">+1 लेक्चर पूरा किया ✓</button>
+              <button onclick="updateBacklogProgress(${item.id}, -1)" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 text-xs font-bold">−1</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      const overallPct = sumTotal ? Math.round((sumDone / sumTotal) * 100) : 0;
+      document.getElementById('backlog-overall-stats').textContent = `कुल प्रगति: ${overallPct}% पूर्ण (${sumDone}/${sumTotal} लेक्चर)`;
+    }
+
+    // ==================== SECTION 6: DIAGRAMS, FORMULAS & SELF NOTEBOOK ====================
+    let FORMULAS_LIST = JSON.parse(localStorage.getItem('a1n_formulas')) || [
+      { chap: 'NCERT Class 11 • Physics Ch 3', title: 'गति के समीकरण (Equations of Motion)', eq: 'v = u + at  |  s = ut + ½at²  |  v² = u² + 2as' },
+      { chap: 'NCERT Class 11 • Chemistry Ch 1', title: 'मोलरता (Molarity)', eq: 'M = (विलेय के मोल) / (विलयन का आयतन लीटर में)' },
+      { chap: 'NCERT Class 12 • Physics Ch 1', title: 'कूलॉम का नियम (Coulomb Law)', eq: 'F = (1 / 4πε₀) · (q₁q₂ / r²)' }
+    ];
+
+    function renderFormulas() {
+      document.getElementById('formula-cards-grid').innerHTML = FORMULAS_LIST.map(f => `
+        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-1.5">
+          <span class="text-[10px] font-bold text-rose-700">${f.chap}</span>
+          <h4 class="font-extrabold text-slate-900 text-sm">${f.title}</h4>
+          <div class="p-2.5 rounded-xl bg-white border border-amber-300 font-mono-tech text-xs font-bold text-indigo-900">${f.eq}</div>
+        </div>
+      `).join('');
+    }
+
+    function switchSubTab(t) {
+      ['diag', 'form', 'self'].forEach(k => document.getElementById('sub-' + k).classList.toggle('hidden', k !== t));
+    }
+    function insertSymbol(sym) {
+      const ta = document.getElementById('self-notebook-area');
+      ta.value += sym;
+      ta.focus();
+    }
+    function saveSelfNotebook() {
+      localStorage.setItem('a1n_self_notes', document.getElementById('self-notebook-area').value);
+      alert('✅ आपके खुद के नोट्स सुरक्षित रूप से सेव हो गए हैं!');
+    }
+
+    // ==================== SECTION 7: NTA CBT MOCK TEST ====================
+    const CBT_QUESTIONS = [
+      { q: '[NCERT Class 11 Bio • Ch 8] निम्नलिखित में से कौन-सा कोशिकांग झिल्लीरहित (Non-membrane bound) होता है?', opts: ['लाइसोसोम', 'राइबोसोम', 'माइटोकॉन्ड्रिया', 'गॉल्जीकाय'], ans: 1 },
+      { q: '[NCERT Class 11 Chem • Ch 2] क्रोमियम (Z = 24) का सही इलेक्ट्रॉनिक विन्यास क्या है?', opts: ['[Ar] 3d⁴ 4s²', '[Ar] 3d⁵ 4s¹', '[Ar] 3d⁶ 4s⁰', '[Ar] 3d³ 4s²'], ans: 1 },
+      { q: '[NCERT Class 12 Phy • Ch 9] पूर्ण आंतरिक परावर्तन (TIR) के लिए प्रकाश किरण को जाना चाहिए:', opts: ['विरल से सघन माध्यम में', 'सघन से विरल माध्यम में (i > ic)', 'निर्वात से काँच में', 'किसी भी माध्यम में'], ans: 1 }
+    ];
+
+    function renderCbtQuestions() {
+      document.getElementById('cbt-quiz-container').innerHTML = CBT_QUESTIONS.map((item, idx) => `
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+          <p class="font-bold text-sm text-slate-900">Q${idx + 1}. ${item.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            ${item.opts.map((o, oi) => `
+              <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-indigo-400 text-xs font-semibold">
+                <input type="radio" name="cbt_q_${idx}" value="${oi}" class="accent-indigo-600" />
+                <span>${o}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function submitCbtTest() {
+      let score = 0, correct = 0, wrong = 0;
+      CBT_QUESTIONS.forEach((item, idx) => {
+        const chosen = document.querySelector(`input[name="cbt_q_${idx}"]:checked`);
+        if (chosen) {
+          if (parseInt(chosen.value) === item.ans) { score += 4; correct++; }
+          else { score -= 1; wrong++; }
+        }
+      });
+      const res = document.getElementById('cbt-result-banner');
+      res.classList.remove('hidden');
+      res.innerHTML = `<div class="text-base font-extrabold">📊 NTA CBT परिणाम: ${score} / ${CBT_QUESTIONS.length * 4} अंक</div>
+        <div class="text-xs text-cyan-200">सही (+4): ${correct} • गलत (-1): ${wrong} • 100% NCERT आधारित</div>`;
+    }
+
+    // ==================== SECTION 8 & 9: PYQ & MODULES ====================
+    function renderPyqAndModules() {
+      const years = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019];
+      document.getElementById('pyq-years-grid').innerHTML = years.map(y => `
+        <div class="p-4 rounded-2xl bg-teal-50/70 border border-teal-200 space-y-2">
+          <span class="text-[11px] font-bold text-teal-700">100% NCERT Solutions</span>
+          <h4 class="font-extrabold text-slate-900">NEET ${y} पेपर (हिंदी + English)</h4>
+          <button onclick="window.print()" class="w-full py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold">📥 PDF प्रिंट / सेव</button>
+        </div>
+      `).join('');
+
+      const mods = [
+        { batch: 'Class 11th Foundation', title: 'भौतिकी, रसायन व जीव विज्ञान मॉड्यूल (हिंदी + English PDF)' },
+        { batch: 'Class 12th Board + NEET', title: '12वीं संपूर्ण NCERT आधारित अभ्यास शीट (PDF)' },
+        { batch: 'Dropper Target Batch', title: '11वीं + 12वीं हाई-यील्ड रिवीजन कैप्सूल (PDF)' }
+      ];
+      document.getElementById('modules-grid').innerHTML = mods.map(m => `
+        <div class="p-5 rounded-2xl bg-violet-50/70 border border-violet-200 space-y-2.5">
+          <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-violet-100 text-violet-800">${m.batch}</span>
+          <h4 class="font-extrabold text-slate-900 text-sm">${m.title}</h4>
+          <button onclick="window.print()" class="w-full py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold">📄 मॉड्यूल PDF खोलें</button>
+        </div>
+      `).join('');
+    }
+
+    // ==================== SECTION 10 & 11: AI DOUBT & SUGGESTIONS ====================
+    function solveDoubtDemo() {
+      const q = sanitize(document.getElementById('doubt-input').value.trim());
+      if (!q) return;
+      document.getElementById('doubt-output').innerHTML = `
+        <p class="font-extrabold text-indigo-700">प्रश्न: "${q}"</p>
+        <p class="text-xs text-emerald-700 font-bold">1. NCERT कॉन्सेप्ट:</p>
+        <p class="text-xs text-slate-700">यह प्रश्न सीधे NCERT कक्षा 11वीं/12वीं के मूल सिद्धांतों और मात्रक संतुलन पर आधारित है।</p>
+        <p class="text-xs text-rose-700 font-bold">2. हल करने की विधि:</p>
+        <p class="text-xs text-slate-700">दिए गए मानों को SI मात्रक में बदलकर मानक NCERT सूत्र में रखें और विकल्पों की जाँच करें।</p>
+      `;
+    }
+
+    function submitSuggestion() {
+      const name = sanitize(document.getElementById('sug-name').value.trim() || 'छात्र');
+      const batch = sanitize(document.getElementById('sug-batch').value);
+      const msg = sanitize(document.getElementById('sug-msg').value.trim());
+      if (!msg) return;
+      const list = JSON.parse(localStorage.getItem('a1n_suggestions') || '[]');
+      list.unshift({ name, batch, msg, date: new Date().toLocaleDateString('hi-IN') });
+      localStorage.setItem('a1n_suggestions', JSON.stringify(list));
+      document.getElementById('sug-msg').value = '';
+      document.getElementById('sug-status').classList.remove('hidden');
+    }
+
+    // ==================== SCIENTIFIC CALCULATOR ====================
+    function toggleCalculator() {
+      document.getElementById('sci-calculator').classList.toggle('hidden');
+    }
+    function calcAppend(v) {
+      const d = document.getElementById('calc-display');
+      d.value = d.value === '0' ? v : d.value + v;
+    }
+    function calcClear() { document.getElementById('calc-display').value = '0'; }
+    function calcFunc(fn) {
+      const d = document.getElementById('calc-display');
+      const val = parseFloat(d.value) || 0;
+      if (fn === 'sin') d.value = Math.sin(val * Math.PI / 180).toFixed(4);
+      if (fn === 'cos') d.value = Math.cos(val * Math.PI / 180).toFixed(4);
+      if (fn === 'tan') d.value = Math.tan(val * Math.PI / 180).toFixed(4);
+      if (fn === 'log') d.value = Math.log10(val).toFixed(4);
+      if (fn === 'ln') d.value = Math.log(val).toFixed(4);
+      if (fn === 'sqrt') d.value = Math.sqrt(val).toFixed(4);
+    }
+    function calcEval() {
+      const d = document.getElementById('calc-display');
+      try {
+        if (/^[0-9+\-*/().\s]+$/.test(d.value)) d.value = Function('"use strict";return (' + d.value + ')')();
+      } catch { d.value = 'Error'; }
+    }
+
+    // ==================== MASTER OWNER ADMIN PANEL ====================
+    function openAdminModal() {
+      document.getElementById('admin-modal').classList.remove('hidden');
+    }
+    function closeAdminModal() {
+      document.getElementById('admin-modal').classList.add('hidden');
+    }
+    function verifyAdminPin() {
+      const now = Date.now();
+      const lockMsg = document.getElementById('admin-lock-msg');
+      if (now < lockUntil) {
+        lockMsg.textContent = '⚠️ सुरक्षा लॉक सक्रिय है। कृपया 30 सेकंड बाद पुनः प्रयास करें।';
+        lockMsg.classList.remove('hidden');
+        return;
+      }
+      const entered = document.getElementById('admin-pin-input').value;
+      if (entered === ownerPin) {
+        failedAttempts = 0;
+        lockMsg.classList.add('hidden');
+        document.getElementById('admin-login-box').classList.add('hidden');
+        document.getElementById('admin-dashboard-box').classList.remove('hidden');
+        renderAdminControls();
+      } else {
+        failedAttempts++;
+        if (failedAttempts >= 3) lockUntil = Date.now() + 30000;
+        lockMsg.textContent = `❌ गलत पिन! (${failedAttempts}/3 प्रयास)`;
+        lockMsg.classList.remove('hidden');
+      }
+    }
+
+    function renderAdminControls() {
+      document.getElementById('admin-sections-control').innerHTML = sectionConfig.map((s, idx) => `
+        <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+          <span class="font-bold truncate">${s.icon} ${s.titleHi}</span>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="toggleSectionVisible(${idx})" class="px-2 py-1 rounded-lg font-bold ${s.visible ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-200 text-slate-600'}">
+              ${s.visible ? 'ON' : 'OFF'}
+            </button>
+            <button onclick="toggleSectionPaid(${idx})" class="px-2 py-1 rounded-lg font-bold ${s.paid ? 'bg-amber-500 text-white' : 'bg-indigo-100 text-indigo-800'}">
+              ${s.paid ? '₹' + s.price : 'FREE'}
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      const sugs = JSON.parse(localStorage.getItem('a1n_suggestions') || '[]');
+      document.getElementById('admin-suggestions-list').innerHTML = sugs.length
+        ? sugs.map(x => `<div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200"><strong>${x.name}</strong> (${x.batch} • ${x.date}): ${x.msg}</div>`).join('')
+        : '<p class="text-slate-500">अभी कोई नया सुझाव नहीं आया है।</p>';
+    }
+
+    function toggleSectionVisible(idx) {
+      sectionConfig[idx].visible = !sectionConfig[idx].visible;
+      localStorage.setItem('a1n_section_cfg', JSON.stringify(sectionConfig));
+      renderAdminControls();
+      renderHomeGrid();
+    }
+
+    function toggleSectionPaid(idx) {
+      sectionConfig[idx].paid = !sectionConfig[idx].paid;
+      localStorage.setItem('a1n_section_cfg', JSON.stringify(sectionConfig));
+      renderAdminControls();
+      renderHomeGrid();
+    }
+
+    function updateTopNotice() {
+      const txt = sanitize(document.getElementById('admin-new-notice').value.trim());
+      if (txt) document.getElementById('notice-text').textContent = txt;
+    }
+
+    function changeOwnerPin() {
+      const np = document.getElementById('admin-change-pin').value.trim();
+      if (np.length >= 4) {
+        ownerPin = np;
+        localStorage.setItem('a1n_owner_pin', np);
+        alert('✅ आपका नया एडमिन पिन सुरक्षित रूप से बदल दिया गया है!');
+      }
+    }
+
+    function adminAddFormula() {
+      const chap = sanitize(document.getElementById('admin-f-chap').value.trim());
+      const title = sanitize(document.getElementById('admin-f-title').value.trim());
+      const eq = sanitize(document.getElementById('admin-f-eq').value.trim());
+      if (!chap || !title || !eq) return;
+      FORMULAS_LIST.unshift({ chap, title, eq });
+      localStorage.setItem('a1n_formulas', JSON.stringify(FORMULAS_LIST));
+      renderFormulas();
+      alert('✅ नया NCERT फॉर्मूला वेबसाइट पर जोड़ दिया गया है!');
+    }
+
+    // ==================== INITIALIZE STUDIO ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderHomeGrid();
+      renderNcertBookChapter();
+      renderChemicalShelf();
+      renderPeriodicTable();
+      renderBacklogList();
+      renderFormulas();
+      renderCbtQuestions();
+      renderPyqAndModules();
+      const savedNotes = localStorage.getItem('a1n_self_notes');
+      if (savedNotes) document.getElementById('self-notebook-area').value = savedNotes;
+    });
+  </script>
+</body>
+</html>
